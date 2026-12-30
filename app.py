@@ -32,7 +32,7 @@ def once(repo, post=False):
                         check=True,
                         timeout=100,
                     )
-                    report = compare(base, head)
+                    report = compare(base, head, checks=True, triage=True)
                 finally:
                     os.chdir(root)
             dest.write_text(json.dumps(report, indent=2))
@@ -66,6 +66,17 @@ def once(repo, post=False):
 if __name__ == "__main__":
     from github import Auth, Github
 
+    config = Path.home() / ".config" / "patchscope" / "installation.json"
+    if config.is_file() and "APP_ID" not in os.environ:
+        info = json.loads(config.read_text())
+        if "installation" not in info:
+            raise SystemExit("Finish GitHub installation first.")
+        os.environ.update(
+            APP_ID=str(info["app"]),
+            INSTALLATION_ID=str(info["installation"]),
+            APP_KEY_FILE=str(config.with_name("app.pem")),
+            GITHUB_REPOSITORY=info["repo"],
+        )
     auth = Auth.AppAuth(
         int(os.environ["APP_ID"]), Path(os.environ["APP_KEY_FILE"]).read_text()
     )

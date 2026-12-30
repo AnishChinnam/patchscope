@@ -22,7 +22,7 @@ Visit http://127.0.0.1:8761/ to edit the examples. The editor treats every line 
 
 ## Review a repository
 
-From a local Git checkout run `python /path/to/review.py origin/main HEAD`. Add `--diff-only` to keep parsing the changed files but omit the repository signature index. Only committed changes since the merge base are reviewed. For CI, copy review.py and assistant_review.py into the target repository root and examples/review.yml into .github/workflows on its trusted base. The example produces a read-only report. It requires no installed GitHub App.
+From a local Git checkout run `python /path/to/review.py origin/main HEAD`. Add `--diff-only` to keep parsing the changed files but omit the repository signature index. Only committed changes since the merge base are reviewed. For CI, copy review.py, assistant_review.py, risk.py, hunk_model.json and diagnostics.py into the target repository root and examples/review.yml into .github/workflows on its trusted base. The example produces a read-only report. It requires no installed GitHub App.
 
 Only after manually checking the output, adding `--post PR_NUMBER` with an authenticated GitHub CLI posts up to 20 inline comments if both revisions still match. Repeating the command may duplicate comments.
 
@@ -32,8 +32,8 @@ Run `python bench.py` to regenerate cases.json and the recorded site. For option
 
 | Mode | Precision | Recall | False positives |
 | --- | --- | --- | --- |
-| Changed files | 3/4 | 3/8 | 1/8 clean |
-| Repository context | 6/7 | 6/8 | 1/8 clean |
+| Changed files | 5/6 | 5/8 | 1/8 clean |
+| Repository context | 8/9 | 8/8 | 1/8 clean |
 
 These 16 handcrafted cases exercise the implemented rules. They do not estimate performance on real PRs. Simple imports and signatures only. Dynamic dispatch, wrappers and intentional suppression can mislead the checks. Local inference incurs no API fees. Timings include first-use model loading and exclude Git I/O. The index reads all Python blobs into memory, so use small repositories.
 
@@ -41,10 +41,23 @@ These 16 handcrafted cases exercise the implemented rules. They do not estimate 
 
 [Paired rules](paired.json) and [model scores](scores.json) use 120 available Python fixes from [BugsInPy](https://github.com/soarsmu/BugsInPy/tree/11c5f1eea954a42132cfd06bf257766a7963e0fd). Run `python real_cases.py PATH_TO_PROJECTS` then `python model_bench.py PATH_TO_PROJECTS QWEN_FOLDER`. The first stage fetches before/after files as text, filters to parseable pairs with changed lines on both sides, and skips unavailable cases. Selection depends on network availability. The second stage independently scores each first hunk without exposing labels to Qwen2.5-0.5B-Instruct.
 
-The AST rules flagged zero changed lines. At threshold 0.5 the model flagged 1/120 before and 0/120 after. Using before as positive and after as negative yields 1/1 proxy precision and 1/120 proxy recall. A single positive says little about precision. Scores favored the pre-fix side in 57/120 comparisons. Mean forward pass was 398 ms per excerpt, excluding tokenization. Paid API spend was zero. Unrelated edits can occur in the same file, so these proxy labels do not identify specific faulty lines.
+The original AST rules flagged zero changed lines. At threshold 0.5 the model flagged 1/120 before and 0/120 after. Using before as positive and after as negative yields 1/1 proxy precision and 1/120 proxy recall. A single positive says little about precision. Scores favored the pre-fix side in 57/120 comparisons. Mean forward pass was 398 ms per excerpt, excluding tokenization. Paid API spend was zero. Unrelated edits can occur in the same file, so these proxy labels do not identify specific faulty lines.
 
 ### Local assistant and GitHub App
 
 Add `--query "data validation" --encoder PATH_TO_MINILM` to review.py to search source chunks. With --model, --explain generates local suggestions for up to five findings. Verify them manually. JavaScript and TypeScript checks use line patterns for async forEach and NaN comparisons. They may match comments and strings.
 
 Install requirements-app.txt and configure a GitHub App with contents and pull requests read access. Disable webhooks for polling. Install on a selected public repository. Set APP_ID, INSTALLATION_ID, APP_KEY_FILE (outside the repository), and GITHUB_REPOSITORY. Run `python app.py` periodically with a single scheduler. The worker fetches Git blobs without checking out PR code and stores reports by revision. Optional --post requires pull request write permission. Use that only after validating the rules. The example Actions workflow needs review.py and assistant_review.py in the target root.
+
+
+### Additional diagnostics and triage
+
+Run `python -m pip install -r requirements-app.txt`, then `python review.py --checks --triage BASE HEAD`. Static analysis runs Ruff in isolated mode on changed Python files. The CLI also detects literal zero divisors and shared mutable constructor defaults. The hand-written suite is a regression suite, not an estimate of general accuracy.
+
+On the 120 development pairs, [broad linting](checks.json) flagged 5 pre-fix and 12 post-fix files. Restricting this to [correctness diagnostics](strict_checks.json) found one real undefined name in PySnooper and flagged zero fixed files. With Ruff installed, run `python evaluate_checks.py PATH_TO_PROJECTS`. This comparison informed rule selection and needs independent validation.
+
+The optional triage model ranks code excerpts without creating findings or posting comments. A logistic regression over normalized Python token patterns learned from 378 other pairs. Identical evaluation excerpts were excluded from training. It ranked 79 of the 120 pre-fix excerpts above their post-fix counterparts. A naive shorter-excerpt baseline scored 99, so the model is experimental. Run `python learn.py PATH_TO_PROJECTS` with scikit-learn to reproduce. See [scores](hunk_scores.json).
+
+### Register a private read-only GitHub App
+
+Run `python install_app.py OWNER REPO` from a private machine. Select only the intended repository on GitHub. The setup utility stores its key outside the checkout under ~/.config/patchscope with owner-only permissions. Use `python app.py` to collect reports. This app has no write permissions. GitHub Actions runs the same checks on pull requests even without the installation.

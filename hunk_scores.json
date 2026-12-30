@@ -1,0 +1,725 @@
+{
+  "train_pairs": 378,
+  "results": [
+    {
+      "project": "cool-RR/PySnooper",
+      "bug": "2",
+      "before": 0.56108,
+      "after": 0.55998
+    },
+    {
+      "project": "cool-RR/PySnooper",
+      "bug": "3",
+      "before": 0.56644,
+      "after": 0.56644
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "10",
+      "before": 0.52093,
+      "after": 0.52773
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "11",
+      "before": 0.49886,
+      "after": 0.53144
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "12",
+      "before": 0.51225,
+      "after": 0.49222
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "2",
+      "before": 0.42986,
+      "after": 0.47438
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "3",
+      "before": 0.50751,
+      "after": 0.45161
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "4",
+      "before": 0.53667,
+      "after": 0.50073
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "5",
+      "before": 0.69264,
+      "after": 0.68234
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "6",
+      "before": 0.24457,
+      "after": 0.18462
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "7",
+      "before": 0.58687,
+      "after": 0.58736
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "8",
+      "before": 0.45641,
+      "after": 0.43725
+    },
+    {
+      "project": "ansible/ansible",
+      "bug": "9",
+      "before": 0.42511,
+      "after": 0.38917
+    },
+    {
+      "project": "psf/black",
+      "bug": "1",
+      "before": 0.4659,
+      "after": 0.40475
+    },
+    {
+      "project": "psf/black",
+      "bug": "10",
+      "before": 0.28025,
+      "after": 0.3019
+    },
+    {
+      "project": "psf/black",
+      "bug": "11",
+      "before": 0.49631,
+      "after": 0.29198
+    },
+    {
+      "project": "psf/black",
+      "bug": "12",
+      "before": 0.47701,
+      "after": 0.52197
+    },
+    {
+      "project": "psf/black",
+      "bug": "2",
+      "before": 0.40024,
+      "after": 0.35728
+    },
+    {
+      "project": "psf/black",
+      "bug": "3",
+      "before": 0.24563,
+      "after": 0.30416
+    },
+    {
+      "project": "psf/black",
+      "bug": "4",
+      "before": 0.70905,
+      "after": 0.609
+    },
+    {
+      "project": "psf/black",
+      "bug": "5",
+      "before": 0.47365,
+      "after": 0.48179
+    },
+    {
+      "project": "psf/black",
+      "bug": "6",
+      "before": 0.57945,
+      "after": 0.55834
+    },
+    {
+      "project": "psf/black",
+      "bug": "7",
+      "before": 0.55807,
+      "after": 0.34603
+    },
+    {
+      "project": "psf/black",
+      "bug": "8",
+      "before": 0.3171,
+      "after": 0.40823
+    },
+    {
+      "project": "psf/black",
+      "bug": "9",
+      "before": 0.28606,
+      "after": 0.2818
+    },
+    {
+      "project": "cookiecutter/cookiecutter",
+      "bug": "1",
+      "before": 0.30911,
+      "after": 0.25631
+    },
+    {
+      "project": "cookiecutter/cookiecutter",
+      "bug": "2",
+      "before": 0.693,
+      "after": 0.61665
+    },
+    {
+      "project": "cookiecutter/cookiecutter",
+      "bug": "3",
+      "before": 0.4526,
+      "after": 0.43901
+    },
+    {
+      "project": "tiangolo/fastapi",
+      "bug": "11",
+      "before": 0.757,
+      "after": 0.61397
+    },
+    {
+      "project": "tiangolo/fastapi",
+      "bug": "12",
+      "before": 0.69285,
+      "after": 0.75582
+    },
+    {
+      "project": "tiangolo/fastapi",
+      "bug": "2",
+      "before": 0.71011,
+      "after": 0.68695
+    },
+    {
+      "project": "tiangolo/fastapi",
+      "bug": "3",
+      "before": 0.68064,
+      "after": 0.45573
+    },
+    {
+      "project": "tiangolo/fastapi",
+      "bug": "4",
+      "before": 0.77152,
+      "after": 0.68132
+    },
+    {
+      "project": "tiangolo/fastapi",
+      "bug": "5",
+      "before": 0.4857,
+      "after": 0.56148
+    },
+    {
+      "project": "tiangolo/fastapi",
+      "bug": "6",
+      "before": 0.32593,
+      "after": 0.29482
+    },
+    {
+      "project": "tiangolo/fastapi",
+      "bug": "7",
+      "before": 0.59669,
+      "after": 0.5832
+    },
+    {
+      "project": "tiangolo/fastapi",
+      "bug": "8",
+      "before": 0.64992,
+      "after": 0.60293
+    },
+    {
+      "project": "tiangolo/fastapi",
+      "bug": "9",
+      "before": 0.38343,
+      "after": 0.33738
+    },
+    {
+      "project": "keras-team/keras",
+      "bug": "1",
+      "before": 0.56906,
+      "after": 0.55032
+    },
+    {
+      "project": "keras-team/keras",
+      "bug": "10",
+      "before": 0.46771,
+      "after": 0.48518
+    },
+    {
+      "project": "keras-team/keras",
+      "bug": "11",
+      "before": 0.52329,
+      "after": 0.50989
+    },
+    {
+      "project": "keras-team/keras",
+      "bug": "3",
+      "before": 0.73138,
+      "after": 0.63519
+    },
+    {
+      "project": "keras-team/keras",
+      "bug": "4",
+      "before": 0.33735,
+      "after": 0.31974
+    },
+    {
+      "project": "keras-team/keras",
+      "bug": "5",
+      "before": 0.30164,
+      "after": 0.35177
+    },
+    {
+      "project": "keras-team/keras",
+      "bug": "6",
+      "before": 0.46102,
+      "after": 0.49581
+    },
+    {
+      "project": "keras-team/keras",
+      "bug": "7",
+      "before": 0.50128,
+      "after": 0.48233
+    },
+    {
+      "project": "keras-team/keras",
+      "bug": "8",
+      "before": 0.61863,
+      "after": 0.55872
+    },
+    {
+      "project": "keras-team/keras",
+      "bug": "9",
+      "before": 0.19503,
+      "after": 0.22339
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "1",
+      "before": 0.77383,
+      "after": 0.7863
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "10",
+      "before": 0.57437,
+      "after": 0.55024
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "11",
+      "before": 0.45628,
+      "after": 0.43122
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "2",
+      "before": 0.5552,
+      "after": 0.48528
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "3",
+      "before": 0.51193,
+      "after": 0.40495
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "4",
+      "before": 0.63024,
+      "after": 0.59092
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "5",
+      "before": 0.37357,
+      "after": 0.37686
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "6",
+      "before": 0.55842,
+      "after": 0.29347
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "7",
+      "before": 0.18574,
+      "after": 0.18861
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "8",
+      "before": 0.48685,
+      "after": 0.45897
+    },
+    {
+      "project": "spotify/luigi",
+      "bug": "9",
+      "before": 0.49719,
+      "after": 0.50365
+    },
+    {
+      "project": "matplotlib/matplotlib",
+      "bug": "1",
+      "before": 0.63389,
+      "after": 0.61356
+    },
+    {
+      "project": "matplotlib/matplotlib",
+      "bug": "10",
+      "before": 0.82716,
+      "after": 0.65865
+    },
+    {
+      "project": "matplotlib/matplotlib",
+      "bug": "11",
+      "before": 0.37695,
+      "after": 0.3248
+    },
+    {
+      "project": "matplotlib/matplotlib",
+      "bug": "2",
+      "before": 0.24504,
+      "after": 0.2438
+    },
+    {
+      "project": "matplotlib/matplotlib",
+      "bug": "3",
+      "before": 0.7183,
+      "after": 0.38442
+    },
+    {
+      "project": "matplotlib/matplotlib",
+      "bug": "4",
+      "before": 0.54923,
+      "after": 0.59726
+    },
+    {
+      "project": "matplotlib/matplotlib",
+      "bug": "5",
+      "before": 0.40666,
+      "after": 0.32537
+    },
+    {
+      "project": "matplotlib/matplotlib",
+      "bug": "6",
+      "before": 0.38184,
+      "after": 0.20205
+    },
+    {
+      "project": "matplotlib/matplotlib",
+      "bug": "7",
+      "before": 0.4474,
+      "after": 0.4459
+    },
+    {
+      "project": "pandas-dev/pandas",
+      "bug": "1",
+      "before": 0.56222,
+      "after": 0.52849
+    },
+    {
+      "project": "pandas-dev/pandas",
+      "bug": "10",
+      "before": 0.4795,
+      "after": 0.51888
+    },
+    {
+      "project": "pandas-dev/pandas",
+      "bug": "11",
+      "before": 0.49857,
+      "after": 0.49817
+    },
+    {
+      "project": "pandas-dev/pandas",
+      "bug": "2",
+      "before": 0.60361,
+      "after": 0.5104
+    },
+    {
+      "project": "pandas-dev/pandas",
+      "bug": "3",
+      "before": 0.74134,
+      "after": 0.50702
+    },
+    {
+      "project": "pandas-dev/pandas",
+      "bug": "4",
+      "before": 0.63128,
+      "after": 0.84427
+    },
+    {
+      "project": "pandas-dev/pandas",
+      "bug": "6",
+      "before": 0.26658,
+      "after": 0.19654
+    },
+    {
+      "project": "pandas-dev/pandas",
+      "bug": "7",
+      "before": 0.48396,
+      "after": 0.41637
+    },
+    {
+      "project": "huge-success/sanic",
+      "bug": "1",
+      "before": 0.75115,
+      "after": 0.75115
+    },
+    {
+      "project": "huge-success/sanic",
+      "bug": "3",
+      "before": 0.51703,
+      "after": 0.45662
+    },
+    {
+      "project": "huge-success/sanic",
+      "bug": "4",
+      "before": 0.60252,
+      "after": 0.56548
+    },
+    {
+      "project": "huge-success/sanic",
+      "bug": "5",
+      "before": 0.5029,
+      "after": 0.49572
+    },
+    {
+      "project": "scrapy/scrapy",
+      "bug": "1",
+      "before": 0.3248,
+      "after": 0.3127
+    },
+    {
+      "project": "scrapy/scrapy",
+      "bug": "10",
+      "before": 0.56469,
+      "after": 0.56592
+    },
+    {
+      "project": "scrapy/scrapy",
+      "bug": "11",
+      "before": 0.44416,
+      "after": 0.39733
+    },
+    {
+      "project": "scrapy/scrapy",
+      "bug": "2",
+      "before": 0.5659,
+      "after": 0.56207
+    },
+    {
+      "project": "scrapy/scrapy",
+      "bug": "3",
+      "before": 0.56865,
+      "after": 0.55835
+    },
+    {
+      "project": "scrapy/scrapy",
+      "bug": "4",
+      "before": 0.5476,
+      "after": 0.5476
+    },
+    {
+      "project": "scrapy/scrapy",
+      "bug": "7",
+      "before": 0.59598,
+      "after": 0.61492
+    },
+    {
+      "project": "explosion/spaCy",
+      "bug": "1",
+      "before": 0.37807,
+      "after": 0.29589
+    },
+    {
+      "project": "explosion/spaCy",
+      "bug": "3",
+      "before": 0.51123,
+      "after": 0.52619
+    },
+    {
+      "project": "explosion/spaCy",
+      "bug": "4",
+      "before": 0.76228,
+      "after": 0.66604
+    },
+    {
+      "project": "explosion/spaCy",
+      "bug": "5",
+      "before": 0.41745,
+      "after": 0.41745
+    },
+    {
+      "project": "explosion/spaCy",
+      "bug": "6",
+      "before": 0.42908,
+      "after": 0.47253
+    },
+    {
+      "project": "explosion/spaCy",
+      "bug": "7",
+      "before": 0.46655,
+      "after": 0.48062
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "1",
+      "before": 0.64481,
+      "after": 0.55442
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "10",
+      "before": 0.34092,
+      "after": 0.20395
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "11",
+      "before": 0.65643,
+      "after": 0.13868
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "2",
+      "before": 0.44122,
+      "after": 0.42215
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "3",
+      "before": 0.44989,
+      "after": 0.47559
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "4",
+      "before": 0.42255,
+      "after": 0.32806
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "5",
+      "before": 0.81811,
+      "after": 0.79382
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "6",
+      "before": 0.50775,
+      "after": 0.48096
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "7",
+      "before": 0.43985,
+      "after": 0.56301
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "8",
+      "before": 0.38881,
+      "after": 0.58724
+    },
+    {
+      "project": "nvbn/thefuck",
+      "bug": "9",
+      "before": 0.51774,
+      "after": 0.44746
+    },
+    {
+      "project": "tornadoweb/tornado",
+      "bug": "1",
+      "before": 0.70383,
+      "after": 0.70383
+    },
+    {
+      "project": "tornadoweb/tornado",
+      "bug": "11",
+      "before": 0.60471,
+      "after": 0.58087
+    },
+    {
+      "project": "tornadoweb/tornado",
+      "bug": "2",
+      "before": 0.51916,
+      "after": 0.51709
+    },
+    {
+      "project": "tornadoweb/tornado",
+      "bug": "3",
+      "before": 0.42425,
+      "after": 0.15311
+    },
+    {
+      "project": "tornadoweb/tornado",
+      "bug": "4",
+      "before": 0.06209,
+      "after": 0.09983
+    },
+    {
+      "project": "tornadoweb/tornado",
+      "bug": "5",
+      "before": 0.75966,
+      "after": 0.55538
+    },
+    {
+      "project": "tornadoweb/tornado",
+      "bug": "6",
+      "before": 0.41421,
+      "after": 0.41937
+    },
+    {
+      "project": "tornadoweb/tornado",
+      "bug": "7",
+      "before": 0.52596,
+      "after": 0.49131
+    },
+    {
+      "project": "tqdm/tqdm",
+      "bug": "1",
+      "before": 0.51282,
+      "after": 0.54466
+    },
+    {
+      "project": "tqdm/tqdm",
+      "bug": "2",
+      "before": 0.55408,
+      "after": 0.33019
+    },
+    {
+      "project": "tqdm/tqdm",
+      "bug": "4",
+      "before": 0.27992,
+      "after": 0.3377
+    },
+    {
+      "project": "tqdm/tqdm",
+      "bug": "5",
+      "before": 0.47645,
+      "after": 0.26266
+    },
+    {
+      "project": "tqdm/tqdm",
+      "bug": "6",
+      "before": 0.5872,
+      "after": 0.50467
+    },
+    {
+      "project": "tqdm/tqdm",
+      "bug": "7",
+      "before": 0.41159,
+      "after": 0.43934
+    },
+    {
+      "project": "tqdm/tqdm",
+      "bug": "8",
+      "before": 0.3861,
+      "after": 0.3861
+    },
+    {
+      "project": "tqdm/tqdm",
+      "bug": "9",
+      "before": 0.70507,
+      "after": 0.70499
+    }
+  ]
+}

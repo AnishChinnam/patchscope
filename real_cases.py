@@ -12,7 +12,7 @@ def value(path, key):
     return re.search(key + '="([^"]+)"', path.read_text())[1]
 
 
-def evaluate(path):
+def evaluate(path, extra=None):
     try:
         repo = (
             value(path.parents[2] / "project.info", "github_url")
@@ -55,6 +55,14 @@ def evaluate(path):
 
         def check(src, lines):
             r = review({name: src}, {name: lines}, False)
+            if extra:
+                start = time.perf_counter()
+                codes = [n["rule"] for n in extra(name, src, lines)]
+                return dict(
+                    flags=len(r["findings"]) + len(codes),
+                    codes=codes,
+                    ms=round(r["elapsed_ms"] + 1000 * (time.perf_counter() - start), 2),
+                )
             return dict(flags=len(r["findings"]), ms=r["elapsed_ms"])
 
         return dict(
@@ -64,7 +72,9 @@ def evaluate(path):
             before=check(old, left),
             after=check(new, right),
         )
-    except (Exception, StopIteration):
+    except Exception:
+        if extra:
+            raise
         return
 
 

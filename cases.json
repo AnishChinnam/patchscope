@@ -13,7 +13,7 @@
           "priority": 0.4861
         }
       ],
-      "elapsed_ms": 8187.23,
+      "elapsed_ms": 8150.12,
       "model": true,
       "context": false
     },
@@ -27,7 +27,7 @@
           "priority": 0.4861
         }
       ],
-      "elapsed_ms": 305.42,
+      "elapsed_ms": 375.76,
       "model": true,
       "context": true
     }
@@ -38,7 +38,7 @@
     "expected": 0,
     "diff": {
       "findings": [],
-      "elapsed_ms": 0.12,
+      "elapsed_ms": 0.13,
       "model": true,
       "context": false
     },
@@ -63,7 +63,7 @@
           "priority": 0.4988
         }
       ],
-      "elapsed_ms": 342.74,
+      "elapsed_ms": 359.56,
       "model": true,
       "context": false
     },
@@ -77,7 +77,7 @@
           "priority": 0.4988
         }
       ],
-      "elapsed_ms": 299.98,
+      "elapsed_ms": 347.13,
       "model": true,
       "context": true
     }
@@ -88,7 +88,7 @@
     "expected": 0,
     "diff": {
       "findings": [],
-      "elapsed_ms": 0.07,
+      "elapsed_ms": 0.08,
       "model": true,
       "context": false
     },
@@ -113,7 +113,7 @@
           "priority": 0.4854
         }
       ],
-      "elapsed_ms": 309.77,
+      "elapsed_ms": 623.11,
       "model": true,
       "context": false
     },
@@ -127,7 +127,7 @@
           "priority": 0.4854
         }
       ],
-      "elapsed_ms": 296.17,
+      "elapsed_ms": 514.41,
       "model": true,
       "context": true
     }
@@ -138,13 +138,13 @@
     "expected": 0,
     "diff": {
       "findings": [],
-      "elapsed_ms": 0.08,
+      "elapsed_ms": 0.09,
       "model": true,
       "context": false
     },
     "repo": {
       "findings": [],
-      "elapsed_ms": 0.08,
+      "elapsed_ms": 0.1,
       "model": true,
       "context": true
     }
@@ -155,7 +155,7 @@
     "expected": 1,
     "diff": {
       "findings": [],
-      "elapsed_ms": 0.04,
+      "elapsed_ms": 0.07,
       "model": true,
       "context": false
     },
@@ -169,7 +169,7 @@
           "priority": 0.4095
         }
       ],
-      "elapsed_ms": 276.3,
+      "elapsed_ms": 374.19,
       "model": true,
       "context": true
     }
@@ -211,7 +211,7 @@
           "priority": 0.4701
         }
       ],
-      "elapsed_ms": 296.96,
+      "elapsed_ms": 355.91,
       "model": true,
       "context": true
     }
@@ -222,7 +222,7 @@
     "expected": 1,
     "diff": {
       "findings": [],
-      "elapsed_ms": 0.08,
+      "elapsed_ms": 0.09,
       "model": true,
       "context": false
     },
@@ -236,7 +236,7 @@
           "priority": 0.5296
         }
       ],
-      "elapsed_ms": 297.04,
+      "elapsed_ms": 544.5,
       "model": true,
       "context": true
     }
@@ -247,13 +247,13 @@
     "expected": 0,
     "diff": {
       "findings": [],
-      "elapsed_ms": 0.07,
+      "elapsed_ms": 0.13,
       "model": true,
       "context": false
     },
     "repo": {
       "findings": [],
-      "elapsed_ms": 0.08,
+      "elapsed_ms": 0.21,
       "model": true,
       "context": true
     }
@@ -264,13 +264,13 @@
     "expected": 0,
     "diff": {
       "findings": [],
-      "elapsed_ms": 0.03,
+      "elapsed_ms": 0.06,
       "model": true,
       "context": false
     },
     "repo": {
       "findings": [],
-      "elapsed_ms": 0.05,
+      "elapsed_ms": 0.16,
       "model": true,
       "context": true
     }
@@ -280,14 +280,30 @@
     "code": "total = amount / 0",
     "expected": 1,
     "diff": {
-      "findings": [],
-      "elapsed_ms": 0.02,
+      "findings": [
+        {
+          "path": "change.py",
+          "line": 1,
+          "rule": "Zero divisor",
+          "note": "A numeric divisor is zero. Check the denominator before this calculation.",
+          "priority": 0.3122
+        }
+      ],
+      "elapsed_ms": 448.05,
       "model": true,
       "context": false
     },
     "repo": {
-      "findings": [],
-      "elapsed_ms": 0.04,
+      "findings": [
+        {
+          "path": "change.py",
+          "line": 1,
+          "rule": "Zero divisor",
+          "note": "A numeric divisor is zero. Check the denominator before this calculation.",
+          "priority": 0.3122
+        }
+      ],
+      "elapsed_ms": 274.13,
       "model": true,
       "context": true
     }
@@ -297,14 +313,30 @@
     "code": "def save(cache=dict()):\n    return cache",
     "expected": 1,
     "diff": {
-      "findings": [],
-      "elapsed_ms": 0.03,
+      "findings": [
+        {
+          "path": "change.py",
+          "line": 1,
+          "rule": "Shared default",
+          "note": "Calls share this mutable default. Use None and create a fresh value inside the function.",
+          "priority": 0.5052
+        }
+      ],
+      "elapsed_ms": 298.54,
       "model": true,
       "context": false
     },
     "repo": {
-      "findings": [],
-      "elapsed_ms": 0.06,
+      "findings": [
+        {
+          "path": "change.py",
+          "line": 1,
+          "rule": "Shared default",
+          "note": "Calls share this mutable default. Use None and create a fresh value inside the function.",
+          "priority": 0.5052
+        }
+      ],
+      "elapsed_ms": 344.67,
       "model": true,
       "context": true
     }
@@ -323,7 +355,7 @@
           "priority": 0.4828
         }
       ],
-      "elapsed_ms": 283.8,
+      "elapsed_ms": 310.36,
       "model": true,
       "context": false
     },
@@ -337,7 +369,7 @@
           "priority": 0.4828
         }
       ],
-      "elapsed_ms": 278.88,
+      "elapsed_ms": 335.13,
       "model": true,
       "context": true
     }
@@ -348,13 +380,13 @@
     "expected": 0,
     "diff": {
       "findings": [],
-      "elapsed_ms": 0.06,
+      "elapsed_ms": 0.08,
       "model": true,
       "context": false
     },
     "repo": {
       "findings": [],
-      "elapsed_ms": 0.07,
+      "elapsed_ms": 0.09,
       "model": true,
       "context": true
     }

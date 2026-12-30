@@ -8,7 +8,7 @@ from review import compare
 class ReviewTests(unittest.TestCase):
     def test_metrics(self):
         rows = run()
-        for mode, expected in [("diff", 3), ("repo", 6)]:
+        for mode, expected in [("diff", 5), ("repo", 8)]:
             flags = [r["expected"] for r in rows if r[mode]["findings"]]
             self.assertEqual((flags.count(1), flags.count(0)), (expected, 1))
 
@@ -88,3 +88,31 @@ class AppTest(unittest.TestCase):
             ]
             once(repo, True)
             pr.create_review.assert_called_once()
+
+
+class CorrectnessTests(unittest.TestCase):
+    def test_new_rules(self):
+        from review import review
+
+        src = "def func(a=set()):\n    return 10 // 0\nlabel='%d' % 0\n"
+        self.assertEqual(
+            [r["line"] for r in review({"f.py": src}, {"f.py": {1, 2, 3}})["findings"]],
+            [1, 2],
+        )
+
+    def test_triage(self):
+        from risk import prioritize
+
+        rows = prioritize({"f.py": "a=0\nx=1\ny=2"}, {"f.py": {1, 2}})
+        self.assertEqual(len(rows), 1)
+        self.assertTrue(0 <= rows[0]["score"] <= 1)
+
+    @unittest.skipUnless(__import__("shutil").which("ruff"), "requires ruff")
+    def test_external_linter(self):
+        from diagnostics import diagnose
+
+        text = "def f(path):\n    return open(other)\n"
+        self.assertEqual(
+            [r["rule"] for r in diagnose("a.py", text, {2}, strict=True)], ["F821"]
+        )
+        self.assertFalse(diagnose("a.py", text, {1}, strict=True))

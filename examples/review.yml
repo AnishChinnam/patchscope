@@ -12,11 +12,12 @@ jobs:
           ref: ${{ github.event.pull_request.base.sha }}
           fetch-depth: 0
           persist-credentials: false
+      - run: python3 -m pip install ruff==0.17.8
       - name: Analyze PR blobs with trusted base code
         env:
           HEAD_SHA: ${{ github.event.pull_request.head.sha }}
         run: |
-          python3 -E -s review.py HEAD "$HEAD_SHA" > "$RUNNER_TEMP/review.json"
+          python3 -E -s review.py --checks --triage HEAD "$HEAD_SHA" > "$RUNNER_TEMP/review.json"
           python3 -I -c 'import json,sys; r=json.load(open(sys.argv[1])); print("Patchscope found",len(r["findings"]),"flags across",r["changed_files"],"source files.")' "$RUNNER_TEMP/review.json" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-artifact@v4
         with:

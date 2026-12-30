@@ -67,9 +67,30 @@ def inspect_file(path, source, lines, context):
             for item in node.names:
                 imports[item.asname or item.name] = (node.module, item.name)
     for n in ast.walk(tree):
+        if (
+            isinstance(n, ast.BinOp)
+            and isinstance(n.op, (ast.Div, ast.FloorDiv, ast.Mod))
+            and isinstance(n.right, ast.Constant)
+            and type(n.right.value) in (int, float)
+            and n.right.value == 0
+        ):
+            if not (
+                isinstance(n.op, ast.Mod)
+                and isinstance(n.left, ast.Constant)
+                and isinstance(n.left.value, (str, bytes))
+            ):
+                add(
+                    n.lineno,
+                    "Zero divisor",
+                    "A numeric divisor is zero. Check the denominator before this calculation.",
+                )
         if isinstance(n, (ast.FunctionDef, ast.AsyncFunctionDef)):
             for default in n.args.defaults + n.args.kw_defaults:
-                if isinstance(default, (ast.List, ast.Dict, ast.Set)):
+                if isinstance(default, (ast.List, ast.Dict, ast.Set)) or (
+                    isinstance(default, ast.Call)
+                    and isinstance(default.func, ast.Name)
+                    and default.func.id in {"list", "set", "dict", "bytearray"}
+                ):
                     add(
                         default.lineno,
                         "Shared default",
@@ -186,7 +207,15 @@ def review(files, changes, use_context=True, weights=None):
 
 
 def compare(
-    base, head, context=True, weights=None, query=None, encoder=None, explain=False
+    base,
+    head,
+    context=True,
+    weights=None,
+    query=None,
+    encoder=None,
+    explain=False,
+    checks=False,
+    triage=False,
 ):
     base, head = [
         git("rev-parse", "--verify", "--end-of-options", ref + "^{commit}").strip()
@@ -236,6 +265,15 @@ def compare(
         if p.endswith((".py", ".js", ".ts", ".tsx", ".jsx"))
     }
     report = review(files, changes, context, weights)
+    if checks:
+        from diagnostics import diagnose
+
+        for path, lines in changes.items():
+            report["findings"].extend(diagnose(path, files[path], lines, strict=True))
+    if triage:
+        from risk import prioritize
+
+        report["triage"] = prioritize(files, changes)
     if query and encoder:
         report["related"] = related(files, query, encoder)
     if explain and weights:
@@ -255,6 +293,14 @@ def main():
     p.add_argument("--encoder")
     p.add_argument("--query")
     p.add_argument("--explain", action="store_true")
+    p.add_argument(
+        "--checks", action="store_true", help="Run isolated Ruff correctness rules"
+    )
+    p.add_argument(
+        "--triage",
+        action="store_true",
+        help="Rank review locations separately from actionable findings",
+    )
     args = p.parse_args()
     if bool(args.query) != bool(args.encoder) or args.explain and not args.model:
         p.error("Use --query with --encoder and --explain with --model")
@@ -266,6 +312,8 @@ def main():
         args.query,
         args.encoder,
         args.explain,
+        args.checks,
+        args.triage,
     )
     print(json.dumps(report, indent=2))
     if args.post and report["findings"]:
