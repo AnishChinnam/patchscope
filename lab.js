@@ -21,6 +21,14 @@ function render(report) {
   for (let f of report.findings) {
     line("h3", f.rule);
     line("p", f.note);
+    if (f.suggestion)
+      line(
+        "p",
+        "Suggested fix · " +
+          f.suggestion
+            .replace(/`{3}(python|javascript|typescript)?/g, "")
+            .trim(),
+      );
     line(
       "small",
       "Line " +
@@ -31,7 +39,11 @@ function render(report) {
     );
   }
   $("timing").textContent =
-    (report.model ? "Qwen + Python checks" : "Python checks") +
+    (report.browser
+      ? "Browser pattern checks"
+      : report.model
+        ? "Qwen + Python checks"
+        : "Python checks") +
     " · " +
     report.elapsed_ms +
     " ms";
@@ -41,6 +53,12 @@ function reset() {
   $("repo").setAttribute("aria-pressed", mode === "repo");
   $("diff").setAttribute("aria-pressed", mode === "diff");
   $("reference").style.visibility = mode === "repo" ? "visible" : "hidden";
+  if ($("language").value !== "py") {
+    $("notes").textContent =
+      "Check async forEach calls and NaN comparisons. Code stays in this tab.";
+    $("timing").textContent = "";
+    return;
+  }
   const sample = cases[$("choose").value];
   if (sample.code === $("code").value) {
     render(sample[mode]);
@@ -50,6 +68,32 @@ function reset() {
     $("timing").textContent = "";
   }
 }
+const drafts = {
+  js: "items.forEach(async item => {\n  await save(item)\n})",
+  ts: "const value: number = Number(input)\nif (value === NaN) throw Error('Invalid')",
+};
+let language = "py";
+$("assistant").hidden = !live;
+$("language").onchange = () => {
+  drafts[language] = $("code").value;
+  language = $("language").value;
+  const py = language === "py";
+  $("code").value = drafts[language];
+  $("file").textContent = "change." + language;
+  $("code").setAttribute(
+    "aria-label",
+    $("language").selectedOptions[0].text + " change",
+  );
+  $("examples").hidden =
+    $("reference").hidden =
+    document.querySelector(".switch").hidden =
+      !py;
+  $("code").readOnly = $("review").hidden = py && !live;
+  $("assistant").hidden = !py || !live;
+  $("mode").textContent =
+    py && !live ? "Recorded example" : "Editable · never executed";
+  reset();
+};
 $("code").oninput = reset;
 $("choose").onchange = () => {
   $("code").value = cases[$("choose").value].code;
@@ -61,6 +105,33 @@ for (let m of ["diff", "repo"])
     reset();
   };
 $("review").onclick = async () => {
+  if (language !== "py") {
+    const start = performance.now(),
+      findings = [];
+    $("code")
+      .value.split("\n")
+      .forEach((s, i) => {
+        if (/^\s*(?:\/\/|\*|\/\*)/.test(s)) return;
+        if (/(?:===?|!==?)\s*NaN\b/.test(s))
+          findings.push({
+            rule: "NaN comparison",
+            note: "Use Number.isNaN(value) to check for NaN.",
+            line: i + 1,
+          });
+        if (/\.forEach\(\s*async\b/.test(s))
+          findings.push({
+            rule: "Unawaited work",
+            note: "forEach ignores returned promises. Use for...of with await or await Promise.all.",
+            line: i + 1,
+          });
+      });
+    render({
+      browser: true,
+      findings,
+      elapsed_ms: (performance.now() - start).toFixed(2),
+    });
+    return;
+  }
   const id = ++version;
   $("review").disabled = true;
   $("notes").textContent = "Reviewing locally…";
@@ -69,7 +140,11 @@ $("review").onclick = async () => {
     const res = await fetch("/api/run", {
       method: "POST",
       headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({ code: $("code").value, context: mode === "repo" }),
+      body: JSON.stringify({
+        code: $("code").value,
+        context: mode === "repo",
+        explain: $("explain").checked,
+      }),
     });
     const report = await res.json();
     if (id === version) render(report);

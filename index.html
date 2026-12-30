@@ -52,14 +52,25 @@
       <div class="intro">
         <h2 class="question">What did the<br />diff miss<span>?</span></h2>
         <p>
-          Review a Python change twice. See what changes when the reviewer can
-          read the rest of the repository.
+          Compare Python reviews with and without repository context, or check
+          JavaScript and TypeScript in your browser.
         </p>
       </div>
       <section class="work" id="reviewer">
         <div class="code">
-          <label>Review sample<select id="choose"></select></label>
-          <div class="path">change.py <small id="mode"></small></div>
+          <label
+            >Language<select id="language">
+              <option value="py">Python</option>
+              <option value="js">JavaScript</option>
+              <option value="ts">TypeScript</option>
+            </select></label
+          >
+          <label id="examples"
+            >Review sample<select id="choose"></select
+          ></label>
+          <div class="path">
+            <span id="file">change.py</span> <small id="mode"></small>
+          </div>
           <textarea
             spellcheck="false"
             id="code"
@@ -79,7 +90,10 @@ def charge(amount, currency):
             ><button id="repo">With context</button>
           </div>
           <div aria-live="polite" id="notes"></div>
-          <button id="review" hidden>Review edits ↗</button
+          <label id="assistant" hidden
+            ><input type="checkbox" id="explain" /> Suggest a fix with local
+            Qwen</label
+          ><button id="review" hidden>Review edits ↗</button
           ><small id="timing"></small>
         </div>
       </section>
