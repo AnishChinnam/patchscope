@@ -94,6 +94,19 @@ def charge(amount, currency):
         </div>
       </section>
       <details>
+        <summary>What happened on 120 real bug fixes?</summary>
+        <p>
+          On 120 paired BugsInPy cases, the rules flagged no changed lines. A
+          separate local model flagged 1 of 120 pre-fix excerpts and none of the
+          post-fix excerpts. Each pair uses the first changed hunk of one file.
+          These excerpts may omit the cause of a bug.
+        </p>
+        <a
+          href="https://github.com/AnishChinnam/patchscope/blob/main/scores.json"
+          >Inspect model scores ↗</a
+        >
+      </details>
+      <details>
         <summary>What the reviewer can miss</summary>
         <p>
           Python syntax checks flag specific patterns. Repository mode adds
@@ -103,8 +116,11 @@ def charge(amount, currency):
           constructor and deliberate suppression examples to see the limits.
         </p>
       </details>
-      <footer><a href="https://github.com/AnishChinnam/patchscope">Source on GitHub ↗</a> &nbsp; · &nbsp; 
-        Patchscope · Python review lab / Local analysis
+      <footer>
+        <a href="https://github.com/AnishChinnam/patchscope"
+          >Source on GitHub ↗</a
+        >
+        &nbsp; · &nbsp; Patchscope · Python review lab / Local analysis
         <a href="#top">Back to top ↑</a>
       </footer>
     </main>
