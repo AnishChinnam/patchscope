@@ -1,0 +1,240 @@
+.poster {
+  --sky: radial-gradient(circle, #e3ffd6, #74e2b8 58%, #40d5a8);
+  --ink: #072b26;
+  --inverse: #bcffdf;
+  --size: min(15.5vw, 25svh);
+  --top: 7%;
+  --art: min(21%, 16vw);
+}
+.poster:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(#0c56452e 0.8px, transparent 1px) 0 0/8px 8px;
+  mask-image: linear-gradient(transparent 15%, black 70%, transparent);
+}
+@font-face {
+  font-family: Cover;
+  font-weight: 400 800;
+  src: url(display.ttf);
+  font-display: swap;
+}
+.poster {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  min-height: 500px;
+  overflow: hidden;
+  isolation: isolate;
+  color: var(--ink);
+  background: var(--sky);
+  letter-spacing: -0.02em;
+}
+.poster a {
+  text-decoration: none;
+  color: inherit;
+}
+.mast,
+.edge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: absolute;
+  left: 5%;
+  right: 5%;
+  z-index: 2;
+}
+.mast {
+  top: 3%;
+  font:
+    500 15px Plex,
+    sans-serif;
+}
+.mast a:hover {
+  text-decoration: underline;
+}
+.mast span:before {
+  content: "";
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: currentColor;
+  margin-right: 9px;
+}
+.poster h1 {
+  font:
+    700 var(--size)/1 Cover,
+    serif;
+  letter-spacing: -0.073em;
+  position: absolute;
+  top: var(--top);
+  width: 100%;
+  text-align: center;
+  margin: 0;
+  padding-right: 0.05em;
+}
+.poster img {
+  position: absolute;
+  display: block;
+  left: 50%;
+  top: var(--art);
+  translate: -50% 0;
+  width: min(78vw, 108svh);
+  height: auto;
+  pointer-events: none;
+}
+.edge {
+  bottom: 5%;
+  gap: 15px;
+}
+.edge p {
+  font:
+    500 clamp(17px, 1.5vw, 23px)/1.25 Plex,
+    sans-serif;
+  max-width: 31ch;
+  text-wrap: balance;
+  margin: 0;
+  color: inherit;
+}
+.edge a {
+  padding: 15px 23px;
+  background: var(--ink);
+  color: var(--inverse);
+  border-radius: 40px;
+  display: flex;
+  align-items: center;
+  gap: 26px;
+  font:
+    600 16px Plex,
+    sans-serif;
+}
+.edge a span {
+  font-size: 21px;
+}
+footer a:last-child {
+  float: right;
+}
+section {
+  scroll-margin-top: 4vh;
+}
+@media (max-aspect-ratio: 11/10) {
+  .edge {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+@media (max-aspect-ratio: 3/4) {
+  .mast {
+    font-size: 13px;
+  }
+  .edge {
+    bottom: 6%;
+    gap: 22px;
+  }
+  .edge p {
+    font-size: 18px;
+  }
+}
+@media (max-width: 580px) {
+  footer a:last-child {
+    display: block;
+    float: none;
+    margin-top: 14px;
+  }
+}
+@media (max-height: 540px) {
+  .edge p {
+    font-size: 14px;
+    max-width: 25ch;
+  }
+  .edge a {
+    font-size: 14px;
+    padding: 10px 16px;
+  }
+  .mast {
+    font-size: 12px;
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .poster h1 {
+    animation: enter 0.86s cubic-bezier(0.18, 0.8, 0.24, 1) backwards;
+  }
+  .poster img {
+    animation: enter 1s 0.08s cubic-bezier(0.18, 0.8, 0.24, 1) backwards;
+  }
+  .glint {
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      112deg,
+      transparent 35%,
+      #fffed740 50%,
+      transparent 65%
+    );
+    animation: sweep 1.65s 0.45s both;
+    pointer-events: none;
+  }
+  .edge a {
+    transition: transform 0.25s;
+  }
+  .edge a:hover {
+    transform: translateY(-4px);
+  }
+  @keyframes enter {
+    from {
+      opacity: 0;
+      transform: translateY(45px);
+    }
+  }
+  @keyframes sweep {
+    from {
+      transform: translateX(-110%);
+    }
+    to {
+      transform: translateX(110%);
+    }
+  }
+}
+@media (max-aspect-ratio: 11/10) {
+  .poster {
+    --top: 16%;
+    --art: calc(16% + 10vw);
+  }
+  .poster img {
+    width: min(109vw, 83svh);
+  }
+}
+@media (max-aspect-ratio: 3/4) {
+  .poster {
+    --top: 25%;
+    --art: calc(25% + 10vw);
+  }
+  .poster img {
+    width: min(112vw, 73svh);
+  }
+}
+@media (min-aspect-ratio: 3/4) and (max-aspect-ratio: 11/10) and (max-height: 780px) {
+  .poster img {
+    width: 64svh;
+  }
+  .edge p {
+    font-size: 16px;
+  }
+  .edge {
+    gap: 9px;
+    bottom: 3%;
+  }
+}
+@media (max-height: 630px) and (max-aspect-ratio: 3/4) {
+  .edge {
+    gap: 10px;
+    bottom: 4%;
+  }
+  .edge p {
+    font-size: 16px;
+  }
+  .edge a {
+    padding: 10px 16px;
+  }
+}
