@@ -1,0 +1,1562 @@
+[
+  {
+    "project": "psf/black",
+    "bug": "1",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 183.69
+    },
+    "after": {
+      "flags": 0,
+      "ms": 130.38
+    }
+  },
+  {
+    "project": "cookiecutter/cookiecutter",
+    "bug": "1",
+    "path": "cookiecutter/generate.py",
+    "before": {
+      "flags": 0,
+      "ms": 4.91
+    },
+    "after": {
+      "flags": 0,
+      "ms": 4.13
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "1",
+    "path": "keras/backend/tensorflow_backend.py",
+    "before": {
+      "flags": 0,
+      "ms": 33.87
+    },
+    "after": {
+      "flags": 0,
+      "ms": 76.5
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "1",
+    "path": "luigi/server.py",
+    "before": {
+      "flags": 0,
+      "ms": 5.49
+    },
+    "after": {
+      "flags": 0,
+      "ms": 8.79
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "1",
+    "path": "lib/matplotlib/backend_bases.py",
+    "before": {
+      "flags": 0,
+      "ms": 36.91
+    },
+    "after": {
+      "flags": 0,
+      "ms": 28.79
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "1",
+    "path": "pandas/core/dtypes/common.py",
+    "before": {
+      "flags": 0,
+      "ms": 18.82
+    },
+    "after": {
+      "flags": 0,
+      "ms": 9.71
+    }
+  },
+  {
+    "project": "huge-success/sanic",
+    "bug": "1",
+    "path": "sanic/app.py",
+    "before": {
+      "flags": 0,
+      "ms": 12.79
+    },
+    "after": {
+      "flags": 0,
+      "ms": 18.75
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "1",
+    "path": "scrapy/spidermiddlewares/offsite.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.86
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.83
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "1",
+    "path": "spacy/errors.py",
+    "before": {
+      "flags": 0,
+      "ms": 3.83
+    },
+    "after": {
+      "flags": 0,
+      "ms": 3.84
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "1",
+    "path": "thefuck/rules/pip_unknown_command.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.26
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.23
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "1",
+    "path": "tornado/websocket.py",
+    "before": {
+      "flags": 0,
+      "ms": 15.46
+    },
+    "after": {
+      "flags": 0,
+      "ms": 14.54
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "1",
+    "path": "tqdm/contrib/__init__.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.92
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.69
+    }
+  },
+  {
+    "project": "cool-RR/PySnooper",
+    "bug": "2",
+    "path": "pysnooper/tracer.py",
+    "before": {
+      "flags": 0,
+      "ms": 5.02
+    },
+    "after": {
+      "flags": 0,
+      "ms": 5.51
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "2",
+    "path": "lib/ansible/utils/version.py",
+    "before": {
+      "flags": 0,
+      "ms": 3.01
+    },
+    "after": {
+      "flags": 0,
+      "ms": 2.68
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "2",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 58.24
+    },
+    "after": {
+      "flags": 0,
+      "ms": 58.25
+    }
+  },
+  {
+    "project": "cookiecutter/cookiecutter",
+    "bug": "2",
+    "path": "cookiecutter/hooks.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.12
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.22
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "2",
+    "path": "fastapi/routing.py",
+    "before": {
+      "flags": 0,
+      "ms": 13.89
+    },
+    "after": {
+      "flags": 0,
+      "ms": 14.46
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "2",
+    "path": "luigi/contrib/beam_dataflow.py",
+    "before": {
+      "flags": 0,
+      "ms": 4.32
+    },
+    "after": {
+      "flags": 0,
+      "ms": 15.93
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "2",
+    "path": "lib/matplotlib/axes/_axes.py",
+    "before": {
+      "flags": 0,
+      "ms": 80.77
+    },
+    "after": {
+      "flags": 0,
+      "ms": 82.75
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "2",
+    "path": "pandas/core/indexing.py",
+    "before": {
+      "flags": 0,
+      "ms": 19.06
+    },
+    "after": {
+      "flags": 0,
+      "ms": 16.86
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "2",
+    "path": "scrapy/utils/datatypes.py",
+    "before": {
+      "flags": 0,
+      "ms": 3.7
+    },
+    "after": {
+      "flags": 0,
+      "ms": 3.81
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "2",
+    "path": "thefuck/utils.py",
+    "before": {
+      "flags": 0,
+      "ms": 8.54
+    },
+    "after": {
+      "flags": 0,
+      "ms": 66.13
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "2",
+    "path": "tornado/http1connection.py",
+    "before": {
+      "flags": 0,
+      "ms": 9.98
+    },
+    "after": {
+      "flags": 0,
+      "ms": 15.34
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "2",
+    "path": "tqdm/std.py",
+    "before": {
+      "flags": 0,
+      "ms": 12.12
+    },
+    "after": {
+      "flags": 0,
+      "ms": 11.73
+    }
+  },
+  {
+    "project": "cool-RR/PySnooper",
+    "bug": "3",
+    "path": "pysnooper/pysnooper.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.59
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.58
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "3",
+    "path": "lib/ansible/module_utils/facts/system/distribution.py",
+    "before": {
+      "flags": 0,
+      "ms": 8.87
+    },
+    "after": {
+      "flags": 0,
+      "ms": 8.38
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "3",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 46.98
+    },
+    "after": {
+      "flags": 0,
+      "ms": 42.93
+    }
+  },
+  {
+    "project": "cookiecutter/cookiecutter",
+    "bug": "3",
+    "path": "cookiecutter/prompt.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.77
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.73
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "3",
+    "path": "fastapi/routing.py",
+    "before": {
+      "flags": 0,
+      "ms": 8.97
+    },
+    "after": {
+      "flags": 0,
+      "ms": 9.29
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "3",
+    "path": "keras/models.py",
+    "before": {
+      "flags": 0,
+      "ms": 2.24
+    },
+    "after": {
+      "flags": 0,
+      "ms": 5.18
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "3",
+    "path": "luigi/parameter.py",
+    "before": {
+      "flags": 0,
+      "ms": 16.85
+    },
+    "after": {
+      "flags": 0,
+      "ms": 6.93
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "3",
+    "path": "lib/matplotlib/markers.py",
+    "before": {
+      "flags": 0,
+      "ms": 9.5
+    },
+    "after": {
+      "flags": 0,
+      "ms": 10.8
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "3",
+    "path": "pandas/core/series.py",
+    "before": {
+      "flags": 0,
+      "ms": 18.5
+    },
+    "after": {
+      "flags": 0,
+      "ms": 30.27
+    }
+  },
+  {
+    "project": "huge-success/sanic",
+    "bug": "3",
+    "path": "sanic/app.py",
+    "before": {
+      "flags": 0,
+      "ms": 10.14
+    },
+    "after": {
+      "flags": 0,
+      "ms": 12.5
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "3",
+    "path": "scrapy/downloadermiddlewares/redirect.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.54
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.6
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "3",
+    "path": "bin/wiki_entity_linking/wikipedia_processor.py",
+    "before": {
+      "flags": 0,
+      "ms": 6.08
+    },
+    "after": {
+      "flags": 0,
+      "ms": 5.27
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "3",
+    "path": "thefuck/shells/fish.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.35
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.57
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "3",
+    "path": "tornado/httpclient.py",
+    "before": {
+      "flags": 0,
+      "ms": 4.16
+    },
+    "after": {
+      "flags": 0,
+      "ms": 4.72
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "4",
+    "path": "lib/ansible/playbook/collectionsearch.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.33
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.82
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "4",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 48.88
+    },
+    "after": {
+      "flags": 0,
+      "ms": 43.29
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "4",
+    "path": "fastapi/openapi/utils.py",
+    "before": {
+      "flags": 0,
+      "ms": 4.34
+    },
+    "after": {
+      "flags": 0,
+      "ms": 3.55
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "4",
+    "path": "keras/optimizers.py",
+    "before": {
+      "flags": 0,
+      "ms": 10.61
+    },
+    "after": {
+      "flags": 0,
+      "ms": 14.54
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "4",
+    "path": "luigi/contrib/redshift.py",
+    "before": {
+      "flags": 0,
+      "ms": 4.11
+    },
+    "after": {
+      "flags": 0,
+      "ms": 3.67
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "4",
+    "path": "lib/matplotlib/axes/_axes.py",
+    "before": {
+      "flags": 0,
+      "ms": 57.49
+    },
+    "after": {
+      "flags": 0,
+      "ms": 53.3
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "4",
+    "path": "pandas/core/indexes/base.py",
+    "before": {
+      "flags": 0,
+      "ms": 34.48
+    },
+    "after": {
+      "flags": 0,
+      "ms": 36.91
+    }
+  },
+  {
+    "project": "huge-success/sanic",
+    "bug": "4",
+    "path": "sanic/request.py",
+    "before": {
+      "flags": 0,
+      "ms": 7.68
+    },
+    "after": {
+      "flags": 0,
+      "ms": 4.58
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "4",
+    "path": "scrapy/contracts/__init__.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.66
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.84
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "4",
+    "path": "spacy/cli/converters/conllu2json.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.57
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.62
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "4",
+    "path": "thefuck/shells/fish.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.5
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.27
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "4",
+    "path": "tornado/web.py",
+    "before": {
+      "flags": 0,
+      "ms": 28.67
+    },
+    "after": {
+      "flags": 0,
+      "ms": 29.73
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "4",
+    "path": "tqdm/_tqdm.py",
+    "before": {
+      "flags": 0,
+      "ms": 10.51
+    },
+    "after": {
+      "flags": 0,
+      "ms": 9.48
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "5",
+    "path": "lib/ansible/module_utils/common/validation.py",
+    "before": {
+      "flags": 0,
+      "ms": 4.05
+    },
+    "after": {
+      "flags": 0,
+      "ms": 3.44
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "5",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 43.09
+    },
+    "after": {
+      "flags": 0,
+      "ms": 39.44
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "5",
+    "path": "fastapi/utils.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.76
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.73
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "5",
+    "path": "keras/utils/data_utils.py",
+    "before": {
+      "flags": 0,
+      "ms": 5.99
+    },
+    "after": {
+      "flags": 0,
+      "ms": 5.48
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "5",
+    "path": "luigi/util.py",
+    "before": {
+      "flags": 0,
+      "ms": 2.14
+    },
+    "after": {
+      "flags": 0,
+      "ms": 4.66
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "5",
+    "path": "lib/matplotlib/axes/_axes.py",
+    "before": {
+      "flags": 0,
+      "ms": 87.6
+    },
+    "after": {
+      "flags": 0,
+      "ms": 94.9
+    }
+  },
+  {
+    "project": "huge-success/sanic",
+    "bug": "5",
+    "path": "sanic/log.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.36
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.35
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "5",
+    "path": "spacy/language.py",
+    "before": {
+      "flags": 0,
+      "ms": 22.93
+    },
+    "after": {
+      "flags": 0,
+      "ms": 18.67
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "5",
+    "path": "thefuck/rules/git_push.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.56
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.52
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "5",
+    "path": "tornado/ioloop.py",
+    "before": {
+      "flags": 0,
+      "ms": 9.65
+    },
+    "after": {
+      "flags": 0,
+      "ms": 10.68
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "5",
+    "path": "tqdm/_tqdm.py",
+    "before": {
+      "flags": 0,
+      "ms": 47.99
+    },
+    "after": {
+      "flags": 0,
+      "ms": 10.28
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "6",
+    "path": "lib/ansible/galaxy/collection.py",
+    "before": {
+      "flags": 0,
+      "ms": 11.76
+    },
+    "after": {
+      "flags": 0,
+      "ms": 11.23
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "6",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 45.92
+    },
+    "after": {
+      "flags": 0,
+      "ms": 52.3
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "6",
+    "path": "fastapi/dependencies/utils.py",
+    "before": {
+      "flags": 0,
+      "ms": 8.58
+    },
+    "after": {
+      "flags": 0,
+      "ms": 7.95
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "6",
+    "path": "keras/engine/training_utils.py",
+    "before": {
+      "flags": 0,
+      "ms": 6.91
+    },
+    "after": {
+      "flags": 0,
+      "ms": 6.05
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "6",
+    "path": "luigi/parameter.py",
+    "before": {
+      "flags": 0,
+      "ms": 10.09
+    },
+    "after": {
+      "flags": 0,
+      "ms": 8.77
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "6",
+    "path": "lib/matplotlib/axes/_axes.py",
+    "before": {
+      "flags": 0,
+      "ms": 78.48
+    },
+    "after": {
+      "flags": 0,
+      "ms": 66.78
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "6",
+    "path": "pandas/core/groupby/grouper.py",
+    "before": {
+      "flags": 0,
+      "ms": 57.5
+    },
+    "after": {
+      "flags": 0,
+      "ms": 43.98
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "6",
+    "path": "spacy/language.py",
+    "before": {
+      "flags": 0,
+      "ms": 14.03
+    },
+    "after": {
+      "flags": 0,
+      "ms": 17.15
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "6",
+    "path": "thefuck/rules/git_branch_exists.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.28
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.28
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "6",
+    "path": "tornado/ioloop.py",
+    "before": {
+      "flags": 0,
+      "ms": 8.34
+    },
+    "after": {
+      "flags": 0,
+      "ms": 9.11
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "6",
+    "path": "tqdm/_tqdm.py",
+    "before": {
+      "flags": 0,
+      "ms": 11.74
+    },
+    "after": {
+      "flags": 0,
+      "ms": 9.8
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "7",
+    "path": "lib/ansible/module_utils/network/eos/config/vlans/vlans.py",
+    "before": {
+      "flags": 0,
+      "ms": 2.54
+    },
+    "after": {
+      "flags": 0,
+      "ms": 2.18
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "7",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 47.53
+    },
+    "after": {
+      "flags": 0,
+      "ms": 50.22
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "7",
+    "path": "fastapi/exception_handlers.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.27
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.27
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "7",
+    "path": "keras/wrappers/scikit_learn.py",
+    "before": {
+      "flags": 0,
+      "ms": 2.52
+    },
+    "after": {
+      "flags": 0,
+      "ms": 2.54
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "7",
+    "path": "luigi/scheduler.py",
+    "before": {
+      "flags": 0,
+      "ms": 21.96
+    },
+    "after": {
+      "flags": 0,
+      "ms": 26.2
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "7",
+    "path": "lib/matplotlib/colors.py",
+    "before": {
+      "flags": 0,
+      "ms": 25.64
+    },
+    "after": {
+      "flags": 0,
+      "ms": 26.58
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "7",
+    "path": "pandas/core/indexes/base.py",
+    "before": {
+      "flags": 0,
+      "ms": 49.87
+    },
+    "after": {
+      "flags": 0,
+      "ms": 43.16
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "7",
+    "path": "scrapy/http/request/form.py",
+    "before": {
+      "flags": 0,
+      "ms": 2.53
+    },
+    "after": {
+      "flags": 0,
+      "ms": 2.8
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "7",
+    "path": "examples/information_extraction/entity_relations.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.94
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.32
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "7",
+    "path": "thefuck/rules/php_s.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.18
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.21
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "7",
+    "path": "tornado/ioloop.py",
+    "before": {
+      "flags": 0,
+      "ms": 6.25
+    },
+    "after": {
+      "flags": 0,
+      "ms": 6.63
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "7",
+    "path": "tqdm/_main.py",
+    "before": {
+      "flags": 0,
+      "ms": 2.6
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.87
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "8",
+    "path": "lib/ansible/plugins/shell/powershell.py",
+    "before": {
+      "flags": 0,
+      "ms": 4.97
+    },
+    "after": {
+      "flags": 0,
+      "ms": 3.33
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "8",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 45.24
+    },
+    "after": {
+      "flags": 0,
+      "ms": 48.77
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "8",
+    "path": "fastapi/routing.py",
+    "before": {
+      "flags": 0,
+      "ms": 8.49
+    },
+    "after": {
+      "flags": 0,
+      "ms": 8.82
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "8",
+    "path": "keras/engine/network.py",
+    "before": {
+      "flags": 0,
+      "ms": 10.4
+    },
+    "after": {
+      "flags": 0,
+      "ms": 12.38
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "8",
+    "path": "luigi/contrib/redshift.py",
+    "before": {
+      "flags": 0,
+      "ms": 3.54
+    },
+    "after": {
+      "flags": 0,
+      "ms": 3.03
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "8",
+    "path": "thefuck/rules/dnf_no_such_command.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.32
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.3
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "8",
+    "path": "tqdm/_tqdm.py",
+    "before": {
+      "flags": 0,
+      "ms": 8.67
+    },
+    "after": {
+      "flags": 0,
+      "ms": 6.09
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "9",
+    "path": "lib/ansible/modules/packaging/os/redhat_subscription.py",
+    "before": {
+      "flags": 0,
+      "ms": 6.66
+    },
+    "after": {
+      "flags": 0,
+      "ms": 6.31
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "9",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 44.32
+    },
+    "after": {
+      "flags": 0,
+      "ms": 39.3
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "9",
+    "path": "fastapi/dependencies/utils.py",
+    "before": {
+      "flags": 0,
+      "ms": 9.29
+    },
+    "after": {
+      "flags": 0,
+      "ms": 7.85
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "9",
+    "path": "docs/autogen.py",
+    "before": {
+      "flags": 0,
+      "ms": 5.72
+    },
+    "after": {
+      "flags": 0,
+      "ms": 5.92
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "9",
+    "path": "luigi/execution_summary.py",
+    "before": {
+      "flags": 0,
+      "ms": 6.12
+    },
+    "after": {
+      "flags": 0,
+      "ms": 6.78
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "9",
+    "path": "thefuck/rules/git_push.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.95
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.54
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "9",
+    "path": "tqdm/_tqdm.py",
+    "before": {
+      "flags": 0,
+      "ms": 5.25
+    },
+    "after": {
+      "flags": 0,
+      "ms": 5.13
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "10",
+    "path": "lib/ansible/modules/system/pamd.py",
+    "before": {
+      "flags": 0,
+      "ms": 6.36
+    },
+    "after": {
+      "flags": 0,
+      "ms": 6.43
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "10",
+    "path": "blib2to3/pgen2/driver.py",
+    "before": {
+      "flags": 0,
+      "ms": 2.86
+    },
+    "after": {
+      "flags": 0,
+      "ms": 2.68
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "10",
+    "path": "keras/engine/training_utils.py",
+    "before": {
+      "flags": 0,
+      "ms": 5.76
+    },
+    "after": {
+      "flags": 0,
+      "ms": 5.97
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "10",
+    "path": "luigi/scheduler.py",
+    "before": {
+      "flags": 0,
+      "ms": 17.2
+    },
+    "after": {
+      "flags": 0,
+      "ms": 14.87
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "10",
+    "path": "lib/matplotlib/axis.py",
+    "before": {
+      "flags": 0,
+      "ms": 27.93
+    },
+    "after": {
+      "flags": 0,
+      "ms": 23.26
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "10",
+    "path": "pandas/core/internals/blocks.py",
+    "before": {
+      "flags": 0,
+      "ms": 24.67
+    },
+    "after": {
+      "flags": 0,
+      "ms": 24.0
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "10",
+    "path": "scrapy/downloadermiddlewares/redirect.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.46
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.48
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "10",
+    "path": "thefuck/rules/man.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.37
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.4
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "11",
+    "path": "lib/ansible/modules/network/ios/ios_banner.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.54
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.34
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "11",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 38.25
+    },
+    "after": {
+      "flags": 0,
+      "ms": 45.86
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "11",
+    "path": "fastapi/dependencies/utils.py",
+    "before": {
+      "flags": 0,
+      "ms": 7.74
+    },
+    "after": {
+      "flags": 0,
+      "ms": 8.12
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "11",
+    "path": "keras/engine/training_generator.py",
+    "before": {
+      "flags": 0,
+      "ms": 6.57
+    },
+    "after": {
+      "flags": 0,
+      "ms": 4.19
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "11",
+    "path": "luigi/scheduler.py",
+    "before": {
+      "flags": 0,
+      "ms": 19.44
+    },
+    "after": {
+      "flags": 0,
+      "ms": 28.15
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "11",
+    "path": "lib/matplotlib/text.py",
+    "before": {
+      "flags": 0,
+      "ms": 29.45
+    },
+    "after": {
+      "flags": 0,
+      "ms": 28.85
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "11",
+    "path": "pandas/core/reshape/concat.py",
+    "before": {
+      "flags": 0,
+      "ms": 4.91
+    },
+    "after": {
+      "flags": 0,
+      "ms": 4.77
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "11",
+    "path": "scrapy/utils/gz.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.47
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.46
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "11",
+    "path": "thefuck/rules/git_push.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.18
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.29
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "11",
+    "path": "tornado/http1connection.py",
+    "before": {
+      "flags": 0,
+      "ms": 9.46
+    },
+    "after": {
+      "flags": 0,
+      "ms": 7.23
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "12",
+    "path": "lib/ansible/plugins/lookup/env.py",
+    "before": {
+      "flags": 0,
+      "ms": 0.18
+    },
+    "after": {
+      "flags": 0,
+      "ms": 0.17
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "12",
+    "path": "black.py",
+    "before": {
+      "flags": 0,
+      "ms": 42.19
+    },
+    "after": {
+      "flags": 0,
+      "ms": 60.29
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "12",
+    "path": "fastapi/security/http.py",
+    "before": {
+      "flags": 0,
+      "ms": 1.59
+    },
+    "after": {
+      "flags": 0,
+      "ms": 1.59
+    }
+  }
+]

@@ -1,0 +1,1682 @@
+[
+  {
+    "project": "psf/black",
+    "bug": "1",
+    "before": {
+      "score": 0.22682,
+      "ms": 2149.9,
+      "tokens": 99
+    },
+    "after": {
+      "score": 0.28909,
+      "ms": 627.7,
+      "tokens": 152
+    }
+  },
+  {
+    "project": "cookiecutter/cookiecutter",
+    "bug": "1",
+    "before": {
+      "score": 0.30085,
+      "ms": 363.9,
+      "tokens": 90
+    },
+    "after": {
+      "score": 0.3166,
+      "ms": 341.6,
+      "tokens": 96
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "1",
+    "before": {
+      "score": 0.16601,
+      "ms": 253.0,
+      "tokens": 65
+    },
+    "after": {
+      "score": 0.14367,
+      "ms": 252.9,
+      "tokens": 68
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "1",
+    "before": {
+      "score": 0.34214,
+      "ms": 284.9,
+      "tokens": 77
+    },
+    "after": {
+      "score": 0.37522,
+      "ms": 317.4,
+      "tokens": 88
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "1",
+    "before": {
+      "score": 0.16612,
+      "ms": 242.4,
+      "tokens": 65
+    },
+    "after": {
+      "score": 0.15692,
+      "ms": 288.2,
+      "tokens": 74
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "1",
+    "before": {
+      "score": 0.25547,
+      "ms": 361.9,
+      "tokens": 103
+    },
+    "after": {
+      "score": 0.28777,
+      "ms": 372.2,
+      "tokens": 107
+    }
+  },
+  {
+    "project": "huge-success/sanic",
+    "bug": "1",
+    "before": {
+      "score": 0.33836,
+      "ms": 353.3,
+      "tokens": 98
+    },
+    "after": {
+      "score": 0.35013,
+      "ms": 354.0,
+      "tokens": 99
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "1",
+    "before": {
+      "score": 0.30778,
+      "ms": 539.1,
+      "tokens": 161
+    },
+    "after": {
+      "score": 0.32894,
+      "ms": 618.4,
+      "tokens": 165
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "1",
+    "before": {
+      "score": 0.17802,
+      "ms": 302.1,
+      "tokens": 83
+    },
+    "after": {
+      "score": 0.20648,
+      "ms": 431.0,
+      "tokens": 102
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "1",
+    "before": {
+      "score": 0.32345,
+      "ms": 360.6,
+      "tokens": 103
+    },
+    "after": {
+      "score": 0.28507,
+      "ms": 342.9,
+      "tokens": 99
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "1",
+    "before": {
+      "score": 0.27851,
+      "ms": 299.5,
+      "tokens": 79
+    },
+    "after": {
+      "score": 0.28799,
+      "ms": 293.5,
+      "tokens": 81
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "1",
+    "before": {
+      "score": 0.33512,
+      "ms": 356.7,
+      "tokens": 104
+    },
+    "after": {
+      "score": 0.33227,
+      "ms": 346.3,
+      "tokens": 104
+    }
+  },
+  {
+    "project": "cool-RR/PySnooper",
+    "bug": "2",
+    "before": {
+      "score": 0.26331,
+      "ms": 226.7,
+      "tokens": 51
+    },
+    "after": {
+      "score": 0.21507,
+      "ms": 236.6,
+      "tokens": 54
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "2",
+    "before": {
+      "score": 0.26263,
+      "ms": 370.5,
+      "tokens": 108
+    },
+    "after": {
+      "score": 0.25977,
+      "ms": 347.2,
+      "tokens": 102
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "2",
+    "before": {
+      "score": 0.26328,
+      "ms": 504.2,
+      "tokens": 158
+    },
+    "after": {
+      "score": 0.36267,
+      "ms": 588.1,
+      "tokens": 175
+    }
+  },
+  {
+    "project": "cookiecutter/cookiecutter",
+    "bug": "2",
+    "before": {
+      "score": 0.35508,
+      "ms": 331.6,
+      "tokens": 99
+    },
+    "after": {
+      "score": 0.4028,
+      "ms": 394.9,
+      "tokens": 118
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "2",
+    "before": {
+      "score": 0.37097,
+      "ms": 345.4,
+      "tokens": 103
+    },
+    "after": {
+      "score": 0.35877,
+      "ms": 393.4,
+      "tokens": 121
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "2",
+    "before": {
+      "score": 0.28238,
+      "ms": 294.3,
+      "tokens": 83
+    },
+    "after": {
+      "score": 0.2841,
+      "ms": 319.4,
+      "tokens": 96
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "2",
+    "before": {
+      "score": 0.21275,
+      "ms": 360.3,
+      "tokens": 105
+    },
+    "after": {
+      "score": 0.20575,
+      "ms": 411.1,
+      "tokens": 124
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "2",
+    "before": {
+      "score": 0.28014,
+      "ms": 368.6,
+      "tokens": 112
+    },
+    "after": {
+      "score": 0.24715,
+      "ms": 358.1,
+      "tokens": 112
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "2",
+    "before": {
+      "score": 0.35335,
+      "ms": 277.6,
+      "tokens": 82
+    },
+    "after": {
+      "score": 0.41075,
+      "ms": 299.5,
+      "tokens": 87
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "2",
+    "before": {
+      "score": 0.29934,
+      "ms": 388.3,
+      "tokens": 119
+    },
+    "after": {
+      "score": 0.2752,
+      "ms": 391.5,
+      "tokens": 121
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "2",
+    "before": {
+      "score": 0.51018,
+      "ms": 327.4,
+      "tokens": 94
+    },
+    "after": {
+      "score": 0.49702,
+      "ms": 366.1,
+      "tokens": 110
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "2",
+    "before": {
+      "score": 0.32052,
+      "ms": 346.5,
+      "tokens": 102
+    },
+    "after": {
+      "score": 0.29946,
+      "ms": 369.3,
+      "tokens": 103
+    }
+  },
+  {
+    "project": "cool-RR/PySnooper",
+    "bug": "3",
+    "before": {
+      "score": 0.42453,
+      "ms": 307.8,
+      "tokens": 89
+    },
+    "after": {
+      "score": 0.43033,
+      "ms": 310.4,
+      "tokens": 88
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "3",
+    "before": {
+      "score": 0.33656,
+      "ms": 404.4,
+      "tokens": 121
+    },
+    "after": {
+      "score": 0.36374,
+      "ms": 472.6,
+      "tokens": 142
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "3",
+    "before": {
+      "score": 0.28091,
+      "ms": 287.6,
+      "tokens": 85
+    },
+    "after": {
+      "score": 0.28533,
+      "ms": 292.7,
+      "tokens": 85
+    }
+  },
+  {
+    "project": "cookiecutter/cookiecutter",
+    "bug": "3",
+    "before": {
+      "score": 0.23792,
+      "ms": 251.6,
+      "tokens": 65
+    },
+    "after": {
+      "score": 0.25035,
+      "ms": 275.1,
+      "tokens": 69
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "3",
+    "before": {
+      "score": 0.26389,
+      "ms": 250.2,
+      "tokens": 66
+    },
+    "after": {
+      "score": 0.34495,
+      "ms": 640.0,
+      "tokens": 193
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "3",
+    "before": {
+      "score": 0.36561,
+      "ms": 334.5,
+      "tokens": 97
+    },
+    "after": {
+      "score": 0.35834,
+      "ms": 419.2,
+      "tokens": 120
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "3",
+    "before": {
+      "score": 0.3459,
+      "ms": 410.8,
+      "tokens": 98
+    },
+    "after": {
+      "score": 0.35719,
+      "ms": 356.8,
+      "tokens": 104
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "3",
+    "before": {
+      "score": 0.26199,
+      "ms": 317.6,
+      "tokens": 80
+    },
+    "after": {
+      "score": 0.23701,
+      "ms": 444.2,
+      "tokens": 123
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "3",
+    "before": {
+      "score": 0.38031,
+      "ms": 354.1,
+      "tokens": 99
+    },
+    "after": {
+      "score": 0.39421,
+      "ms": 397.2,
+      "tokens": 115
+    }
+  },
+  {
+    "project": "huge-success/sanic",
+    "bug": "3",
+    "before": {
+      "score": 0.25027,
+      "ms": 295.0,
+      "tokens": 82
+    },
+    "after": {
+      "score": 0.25712,
+      "ms": 478.0,
+      "tokens": 144
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "3",
+    "before": {
+      "score": 0.18692,
+      "ms": 238.3,
+      "tokens": 57
+    },
+    "after": {
+      "score": 0.15925,
+      "ms": 251.8,
+      "tokens": 59
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "3",
+    "before": {
+      "score": 0.37514,
+      "ms": 495.8,
+      "tokens": 146
+    },
+    "after": {
+      "score": 0.3469,
+      "ms": 517.9,
+      "tokens": 157
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "3",
+    "before": {
+      "score": 0.29729,
+      "ms": 381.0,
+      "tokens": 113
+    },
+    "after": {
+      "score": 0.30471,
+      "ms": 363.4,
+      "tokens": 109
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "3",
+    "before": {
+      "score": 0.19481,
+      "ms": 324.6,
+      "tokens": 97
+    },
+    "after": {
+      "score": 0.184,
+      "ms": 565.5,
+      "tokens": 171
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "4",
+    "before": {
+      "score": 0.21058,
+      "ms": 274.6,
+      "tokens": 73
+    },
+    "after": {
+      "score": 0.22306,
+      "ms": 319.6,
+      "tokens": 93
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "4",
+    "before": {
+      "score": 0.29054,
+      "ms": 282.3,
+      "tokens": 84
+    },
+    "after": {
+      "score": 0.286,
+      "ms": 414.5,
+      "tokens": 121
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "4",
+    "before": {
+      "score": 0.4577,
+      "ms": 331.2,
+      "tokens": 100
+    },
+    "after": {
+      "score": 0.43597,
+      "ms": 378.4,
+      "tokens": 116
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "4",
+    "before": {
+      "score": 0.19171,
+      "ms": 329.8,
+      "tokens": 98
+    },
+    "after": {
+      "score": 0.19903,
+      "ms": 343.3,
+      "tokens": 100
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "4",
+    "before": {
+      "score": 0.27002,
+      "ms": 327.5,
+      "tokens": 94
+    },
+    "after": {
+      "score": 0.25157,
+      "ms": 339.0,
+      "tokens": 97
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "4",
+    "before": {
+      "score": 0.25122,
+      "ms": 366.5,
+      "tokens": 108
+    },
+    "after": {
+      "score": 0.24775,
+      "ms": 364.3,
+      "tokens": 107
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "4",
+    "before": {
+      "score": 0.26869,
+      "ms": 247.2,
+      "tokens": 67
+    },
+    "after": {
+      "score": 0.32245,
+      "ms": 277.2,
+      "tokens": 82
+    }
+  },
+  {
+    "project": "huge-success/sanic",
+    "bug": "4",
+    "before": {
+      "score": 0.3935,
+      "ms": 316.6,
+      "tokens": 96
+    },
+    "after": {
+      "score": 0.44148,
+      "ms": 366.6,
+      "tokens": 106
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "4",
+    "before": {
+      "score": 0.29698,
+      "ms": 294.9,
+      "tokens": 85
+    },
+    "after": {
+      "score": 0.29647,
+      "ms": 287.1,
+      "tokens": 85
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "4",
+    "before": {
+      "score": 0.26756,
+      "ms": 380.9,
+      "tokens": 113
+    },
+    "after": {
+      "score": 0.27158,
+      "ms": 391.7,
+      "tokens": 116
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "4",
+    "before": {
+      "score": 0.35707,
+      "ms": 455.0,
+      "tokens": 133
+    },
+    "after": {
+      "score": 0.38085,
+      "ms": 570.7,
+      "tokens": 176
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "4",
+    "before": {
+      "score": 0.21256,
+      "ms": 644.3,
+      "tokens": 200
+    },
+    "after": {
+      "score": 0.16183,
+      "ms": 647.0,
+      "tokens": 199
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "4",
+    "before": {
+      "score": 0.28845,
+      "ms": 328.0,
+      "tokens": 90
+    },
+    "after": {
+      "score": 0.32157,
+      "ms": 340.1,
+      "tokens": 94
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "5",
+    "before": {
+      "score": 0.26393,
+      "ms": 264.2,
+      "tokens": 71
+    },
+    "after": {
+      "score": 0.2533,
+      "ms": 264.6,
+      "tokens": 72
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "5",
+    "before": {
+      "score": 0.29712,
+      "ms": 303.7,
+      "tokens": 86
+    },
+    "after": {
+      "score": 0.25917,
+      "ms": 353.8,
+      "tokens": 99
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "5",
+    "before": {
+      "score": 0.26241,
+      "ms": 374.3,
+      "tokens": 102
+    },
+    "after": {
+      "score": 0.28213,
+      "ms": 385.8,
+      "tokens": 106
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "5",
+    "before": {
+      "score": 0.44459,
+      "ms": 354.2,
+      "tokens": 101
+    },
+    "after": {
+      "score": 0.42095,
+      "ms": 447.5,
+      "tokens": 127
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "5",
+    "before": {
+      "score": 0.35366,
+      "ms": 567.9,
+      "tokens": 167
+    },
+    "after": {
+      "score": 0.39564,
+      "ms": 687.7,
+      "tokens": 184
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "5",
+    "before": {
+      "score": 0.24403,
+      "ms": 379.9,
+      "tokens": 78
+    },
+    "after": {
+      "score": 0.31108,
+      "ms": 442.7,
+      "tokens": 122
+    }
+  },
+  {
+    "project": "huge-success/sanic",
+    "bug": "5",
+    "before": {
+      "score": 0.43108,
+      "ms": 324.1,
+      "tokens": 89
+    },
+    "after": {
+      "score": 0.39843,
+      "ms": 346.0,
+      "tokens": 91
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "5",
+    "before": {
+      "score": 0.33451,
+      "ms": 348.6,
+      "tokens": 98
+    },
+    "after": {
+      "score": 0.33764,
+      "ms": 343.2,
+      "tokens": 98
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "5",
+    "before": {
+      "score": 0.34641,
+      "ms": 273.5,
+      "tokens": 73
+    },
+    "after": {
+      "score": 0.40188,
+      "ms": 279.2,
+      "tokens": 76
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "5",
+    "before": {
+      "score": 0.37193,
+      "ms": 427.8,
+      "tokens": 122
+    },
+    "after": {
+      "score": 0.31741,
+      "ms": 628.1,
+      "tokens": 184
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "5",
+    "before": {
+      "score": 0.34879,
+      "ms": 380.4,
+      "tokens": 106
+    },
+    "after": {
+      "score": 0.34169,
+      "ms": 506.3,
+      "tokens": 145
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "6",
+    "before": {
+      "score": 0.34612,
+      "ms": 472.3,
+      "tokens": 131
+    },
+    "after": {
+      "score": 0.26697,
+      "ms": 546.4,
+      "tokens": 161
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "6",
+    "before": {
+      "score": 0.17457,
+      "ms": 306.0,
+      "tokens": 88
+    },
+    "after": {
+      "score": 0.16995,
+      "ms": 363.8,
+      "tokens": 103
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "6",
+    "before": {
+      "score": 0.29377,
+      "ms": 325.1,
+      "tokens": 96
+    },
+    "after": {
+      "score": 0.32893,
+      "ms": 365.7,
+      "tokens": 105
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "6",
+    "before": {
+      "score": 0.3505,
+      "ms": 295.3,
+      "tokens": 83
+    },
+    "after": {
+      "score": 0.40114,
+      "ms": 309.0,
+      "tokens": 87
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "6",
+    "before": {
+      "score": 0.36897,
+      "ms": 381.1,
+      "tokens": 110
+    },
+    "after": {
+      "score": 0.31865,
+      "ms": 728.5,
+      "tokens": 188
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "6",
+    "before": {
+      "score": 0.35393,
+      "ms": 458.6,
+      "tokens": 124
+    },
+    "after": {
+      "score": 0.29189,
+      "ms": 686.2,
+      "tokens": 179
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "6",
+    "before": {
+      "score": 0.2956,
+      "ms": 363.4,
+      "tokens": 80
+    },
+    "after": {
+      "score": 0.34988,
+      "ms": 463.3,
+      "tokens": 102
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "6",
+    "before": {
+      "score": 0.28891,
+      "ms": 493.6,
+      "tokens": 120
+    },
+    "after": {
+      "score": 0.27985,
+      "ms": 523.2,
+      "tokens": 125
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "6",
+    "before": {
+      "score": 0.38752,
+      "ms": 612.0,
+      "tokens": 161
+    },
+    "after": {
+      "score": 0.39522,
+      "ms": 638.9,
+      "tokens": 172
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "6",
+    "before": {
+      "score": 0.2251,
+      "ms": 333.7,
+      "tokens": 86
+    },
+    "after": {
+      "score": 0.23104,
+      "ms": 320.3,
+      "tokens": 82
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "6",
+    "before": {
+      "score": 0.38608,
+      "ms": 344.0,
+      "tokens": 96
+    },
+    "after": {
+      "score": 0.38784,
+      "ms": 381.3,
+      "tokens": 101
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "7",
+    "before": {
+      "score": 0.29281,
+      "ms": 492.2,
+      "tokens": 138
+    },
+    "after": {
+      "score": 0.27286,
+      "ms": 514.7,
+      "tokens": 149
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "7",
+    "before": {
+      "score": 0.18972,
+      "ms": 308.5,
+      "tokens": 83
+    },
+    "after": {
+      "score": 0.28615,
+      "ms": 455.1,
+      "tokens": 132
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "7",
+    "before": {
+      "score": 0.22405,
+      "ms": 245.0,
+      "tokens": 56
+    },
+    "after": {
+      "score": 0.21471,
+      "ms": 259.3,
+      "tokens": 66
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "7",
+    "before": {
+      "score": 0.23611,
+      "ms": 327.7,
+      "tokens": 91
+    },
+    "after": {
+      "score": 0.23449,
+      "ms": 338.8,
+      "tokens": 95
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "7",
+    "before": {
+      "score": 0.30403,
+      "ms": 513.4,
+      "tokens": 152
+    },
+    "after": {
+      "score": 0.28775,
+      "ms": 576.0,
+      "tokens": 171
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "7",
+    "before": {
+      "score": 0.24666,
+      "ms": 332.8,
+      "tokens": 97
+    },
+    "after": {
+      "score": 0.22784,
+      "ms": 330.5,
+      "tokens": 98
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "7",
+    "before": {
+      "score": 0.21677,
+      "ms": 440.7,
+      "tokens": 129
+    },
+    "after": {
+      "score": 0.1961,
+      "ms": 407.3,
+      "tokens": 122
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "7",
+    "before": {
+      "score": 0.18221,
+      "ms": 333.3,
+      "tokens": 100
+    },
+    "after": {
+      "score": 0.24715,
+      "ms": 376.9,
+      "tokens": 111
+    }
+  },
+  {
+    "project": "explosion/spaCy",
+    "bug": "7",
+    "before": {
+      "score": 0.28512,
+      "ms": 276.1,
+      "tokens": 78
+    },
+    "after": {
+      "score": 0.28314,
+      "ms": 281.9,
+      "tokens": 78
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "7",
+    "before": {
+      "score": 0.2949,
+      "ms": 278.7,
+      "tokens": 78
+    },
+    "after": {
+      "score": 0.35369,
+      "ms": 263.1,
+      "tokens": 73
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "7",
+    "before": {
+      "score": 0.22471,
+      "ms": 279.8,
+      "tokens": 78
+    },
+    "after": {
+      "score": 0.21374,
+      "ms": 284.7,
+      "tokens": 81
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "7",
+    "before": {
+      "score": 0.38086,
+      "ms": 447.4,
+      "tokens": 132
+    },
+    "after": {
+      "score": 0.39749,
+      "ms": 456.7,
+      "tokens": 136
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "8",
+    "before": {
+      "score": 0.18542,
+      "ms": 260.4,
+      "tokens": 71
+    },
+    "after": {
+      "score": 0.22465,
+      "ms": 272.9,
+      "tokens": 76
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "8",
+    "before": {
+      "score": 0.35156,
+      "ms": 464.3,
+      "tokens": 127
+    },
+    "after": {
+      "score": 0.35195,
+      "ms": 609.7,
+      "tokens": 171
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "8",
+    "before": {
+      "score": 0.40252,
+      "ms": 322.5,
+      "tokens": 87
+    },
+    "after": {
+      "score": 0.29725,
+      "ms": 409.2,
+      "tokens": 113
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "8",
+    "before": {
+      "score": 0.36339,
+      "ms": 408.2,
+      "tokens": 116
+    },
+    "after": {
+      "score": 0.41174,
+      "ms": 538.7,
+      "tokens": 160
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "8",
+    "before": {
+      "score": 0.28888,
+      "ms": 452.2,
+      "tokens": 129
+    },
+    "after": {
+      "score": 0.35841,
+      "ms": 469.6,
+      "tokens": 135
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "8",
+    "before": {
+      "score": 0.32003,
+      "ms": 377.9,
+      "tokens": 109
+    },
+    "after": {
+      "score": 0.29138,
+      "ms": 259.8,
+      "tokens": 71
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "8",
+    "before": {
+      "score": 0.32825,
+      "ms": 427.7,
+      "tokens": 123
+    },
+    "after": {
+      "score": 0.35384,
+      "ms": 419.0,
+      "tokens": 125
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "9",
+    "before": {
+      "score": 0.24752,
+      "ms": 383.5,
+      "tokens": 120
+    },
+    "after": {
+      "score": 0.26949,
+      "ms": 441.9,
+      "tokens": 133
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "9",
+    "before": {
+      "score": 0.32473,
+      "ms": 557.5,
+      "tokens": 143
+    },
+    "after": {
+      "score": 0.33734,
+      "ms": 492.7,
+      "tokens": 152
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "9",
+    "before": {
+      "score": 0.29677,
+      "ms": 434.7,
+      "tokens": 130
+    },
+    "after": {
+      "score": 0.40404,
+      "ms": 486.1,
+      "tokens": 145
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "9",
+    "before": {
+      "score": 0.28613,
+      "ms": 463.5,
+      "tokens": 131
+    },
+    "after": {
+      "score": 0.30606,
+      "ms": 455.7,
+      "tokens": 132
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "9",
+    "before": {
+      "score": 0.2816,
+      "ms": 677.1,
+      "tokens": 202
+    },
+    "after": {
+      "score": 0.26896,
+      "ms": 694.7,
+      "tokens": 207
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "9",
+    "before": {
+      "score": 0.36852,
+      "ms": 376.6,
+      "tokens": 107
+    },
+    "after": {
+      "score": 0.31341,
+      "ms": 427.5,
+      "tokens": 128
+    }
+  },
+  {
+    "project": "tqdm/tqdm",
+    "bug": "9",
+    "before": {
+      "score": 0.32575,
+      "ms": 547.5,
+      "tokens": 165
+    },
+    "after": {
+      "score": 0.29245,
+      "ms": 549.6,
+      "tokens": 166
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "10",
+    "before": {
+      "score": 0.33917,
+      "ms": 318.9,
+      "tokens": 98
+    },
+    "after": {
+      "score": 0.35744,
+      "ms": 366.2,
+      "tokens": 110
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "10",
+    "before": {
+      "score": 0.42139,
+      "ms": 336.6,
+      "tokens": 100
+    },
+    "after": {
+      "score": 0.43685,
+      "ms": 305.0,
+      "tokens": 87
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "10",
+    "before": {
+      "score": 0.16998,
+      "ms": 299.2,
+      "tokens": 80
+    },
+    "after": {
+      "score": 0.19999,
+      "ms": 466.2,
+      "tokens": 101
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "10",
+    "before": {
+      "score": 0.24215,
+      "ms": 296.8,
+      "tokens": 77
+    },
+    "after": {
+      "score": 0.23132,
+      "ms": 408.1,
+      "tokens": 90
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "10",
+    "before": {
+      "score": 0.19905,
+      "ms": 383.3,
+      "tokens": 100
+    },
+    "after": {
+      "score": 0.25912,
+      "ms": 573.8,
+      "tokens": 156
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "10",
+    "before": {
+      "score": 0.37758,
+      "ms": 315.8,
+      "tokens": 82
+    },
+    "after": {
+      "score": 0.36583,
+      "ms": 339.1,
+      "tokens": 86
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "10",
+    "before": {
+      "score": 0.22281,
+      "ms": 337.6,
+      "tokens": 90
+    },
+    "after": {
+      "score": 0.19138,
+      "ms": 342.4,
+      "tokens": 91
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "10",
+    "before": {
+      "score": 0.33025,
+      "ms": 501.4,
+      "tokens": 134
+    },
+    "after": {
+      "score": 0.26605,
+      "ms": 728.2,
+      "tokens": 201
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "11",
+    "before": {
+      "score": 0.25194,
+      "ms": 381.5,
+      "tokens": 98
+    },
+    "after": {
+      "score": 0.29392,
+      "ms": 337.7,
+      "tokens": 96
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "11",
+    "before": {
+      "score": 0.2807,
+      "ms": 304.1,
+      "tokens": 83
+    },
+    "after": {
+      "score": 0.29406,
+      "ms": 596.7,
+      "tokens": 167
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "11",
+    "before": {
+      "score": 0.48719,
+      "ms": 419.2,
+      "tokens": 113
+    },
+    "after": {
+      "score": 0.4723,
+      "ms": 514.9,
+      "tokens": 148
+    }
+  },
+  {
+    "project": "keras-team/keras",
+    "bug": "11",
+    "before": {
+      "score": 0.17743,
+      "ms": 268.5,
+      "tokens": 66
+    },
+    "after": {
+      "score": 0.185,
+      "ms": 283.8,
+      "tokens": 74
+    }
+  },
+  {
+    "project": "spotify/luigi",
+    "bug": "11",
+    "before": {
+      "score": 0.23951,
+      "ms": 421.0,
+      "tokens": 117
+    },
+    "after": {
+      "score": 0.23758,
+      "ms": 451.8,
+      "tokens": 126
+    }
+  },
+  {
+    "project": "matplotlib/matplotlib",
+    "bug": "11",
+    "before": {
+      "score": 0.38582,
+      "ms": 430.7,
+      "tokens": 126
+    },
+    "after": {
+      "score": 0.35248,
+      "ms": 496.3,
+      "tokens": 130
+    }
+  },
+  {
+    "project": "pandas-dev/pandas",
+    "bug": "11",
+    "before": {
+      "score": 0.23696,
+      "ms": 451.8,
+      "tokens": 119
+    },
+    "after": {
+      "score": 0.198,
+      "ms": 449.7,
+      "tokens": 126
+    }
+  },
+  {
+    "project": "scrapy/scrapy",
+    "bug": "11",
+    "before": {
+      "score": 0.40491,
+      "ms": 290.4,
+      "tokens": 77
+    },
+    "after": {
+      "score": 0.36491,
+      "ms": 305.1,
+      "tokens": 82
+    }
+  },
+  {
+    "project": "nvbn/thefuck",
+    "bug": "11",
+    "before": {
+      "score": 0.25345,
+      "ms": 297.8,
+      "tokens": 80
+    },
+    "after": {
+      "score": 0.34757,
+      "ms": 652.4,
+      "tokens": 183
+    }
+  },
+  {
+    "project": "tornadoweb/tornado",
+    "bug": "11",
+    "before": {
+      "score": 0.28843,
+      "ms": 345.0,
+      "tokens": 93
+    },
+    "after": {
+      "score": 0.29863,
+      "ms": 340.8,
+      "tokens": 96
+    }
+  },
+  {
+    "project": "ansible/ansible",
+    "bug": "12",
+    "before": {
+      "score": 0.28378,
+      "ms": 286.5,
+      "tokens": 67
+    },
+    "after": {
+      "score": 0.26878,
+      "ms": 286.0,
+      "tokens": 72
+    }
+  },
+  {
+    "project": "psf/black",
+    "bug": "12",
+    "before": {
+      "score": 0.24365,
+      "ms": 464.5,
+      "tokens": 127
+    },
+    "after": {
+      "score": 0.26618,
+      "ms": 484.9,
+      "tokens": 134
+    }
+  },
+  {
+    "project": "tiangolo/fastapi",
+    "bug": "12",
+    "before": {
+      "score": 0.19435,
+      "ms": 336.4,
+      "tokens": 91
+    },
+    "after": {
+      "score": 0.25594,
+      "ms": 371.2,
+      "tokens": 104
+    }
+  }
+]

@@ -2,6 +2,7 @@
 
 import ast, argparse, json, re, subprocess, time
 from pathlib import Path
+from assistant_review import script_checks, related, suggest
 from functools import lru_cache
 
 
@@ -26,6 +27,8 @@ def changed(patch):
 def signatures(files):
     result = {}
     for path, source in files.items():
+        if not path.endswith(".py"):
+            continue
         try:
             tree = ast.parse(source)
         except (SyntaxError, ValueError):
@@ -168,7 +171,9 @@ def review(files, changes, use_context=True, weights=None):
     index = signatures(files) if use_context else {}
     notes = []
     for path, lines in changes.items():
-        for note in inspect_file(path, files[path], lines, index):
+        for note in (inspect_file if path.endswith(".py") else script_checks)(
+            path, files[path], lines, index
+        ):
             if weights:
                 note["priority"] = rank(weights, files[path], note)
             notes.append(note)
@@ -180,7 +185,9 @@ def review(files, changes, use_context=True, weights=None):
     )
 
 
-def compare(base, head, context=True, weights=None):
+def compare(
+    base, head, context=True, weights=None, query=None, encoder=None, explain=False
+):
     base, head = [
         git("rev-parse", "--verify", "--end-of-options", ref + "^{commit}").strip()
         for ref in (base, head)
@@ -196,6 +203,10 @@ def compare(base, head, context=True, weights=None):
         head,
         "--",
         "*.py",
+        "*.js",
+        "*.ts",
+        "*.tsx",
+        "*.jsx",
     ).split("\0")[:-1]
     changes = {
         p: changed(
@@ -222,9 +233,14 @@ def compare(base, head, context=True, weights=None):
     files = {
         p: git("cat-file", "blob", head + ":" + p)
         for p in all_paths
-        if p.endswith(".py")
+        if p.endswith((".py", ".js", ".ts", ".tsx", ".jsx"))
     }
     report = review(files, changes, context, weights)
+    if query and encoder:
+        report["related"] = related(files, query, encoder)
+    if explain and weights:
+        for n in report["findings"][:5]:
+            n["suggestion"] = suggest(weights, files[n["path"]], n)
     report.update(base=base, head=head, changed_files=len(paths))
     return report
 
@@ -236,8 +252,21 @@ def main():
     p.add_argument("--diff-only", action="store_true")
     p.add_argument("--model", type=Path)
     p.add_argument("--post", type=int, metavar="PR")
+    p.add_argument("--encoder")
+    p.add_argument("--query")
+    p.add_argument("--explain", action="store_true")
     args = p.parse_args()
-    report = compare(args.base, args.head, not args.diff_only, args.model)
+    if bool(args.query) != bool(args.encoder) or args.explain and not args.model:
+        p.error("Use --query with --encoder and --explain with --model")
+    report = compare(
+        args.base,
+        args.head,
+        not args.diff_only,
+        args.model,
+        args.query,
+        args.encoder,
+        args.explain,
+    )
     print(json.dumps(report, indent=2))
     if args.post and report["findings"]:
         pr = json.loads(

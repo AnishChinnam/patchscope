@@ -42,3 +42,49 @@ class ReviewTests(unittest.TestCase):
             self.assertEqual(
                 [n["line"] for n in compare("HEAD~", "HEAD")["findings"]], [4]
             )
+
+
+class ScriptTests(unittest.TestCase):
+    def test_changed(self):
+        from review import review
+
+        self.assertEqual(
+            len(
+                review({"a.ts": "x === NaN\nxs.forEach(async x=>x)"}, {"a.ts": {2}})[
+                    "findings"
+                ]
+            ),
+            1,
+        )
+
+
+class AppTest(unittest.TestCase):
+    def test_duplicate(self):
+        from unittest.mock import Mock
+        import json
+        from app import once
+
+        with tempfile.TemporaryDirectory() as tmp, chdir(tmp):
+            repo = Mock(full_name="example/sample")
+            pr = Mock(number=1)
+            pr.base.sha = "a" * 40
+            pr.head.sha = "b" * 40
+            repo.get_pulls.return_value = [pr]
+            repo.get_pull.return_value = pr
+            pr.get_reviews.return_value = []
+            dest = (
+                Path("reports/example/sample") / f"1-{pr.base.sha}-{pr.head.sha}.json"
+            )
+            dest.parent.mkdir(parents=True)
+            dest.write_text(
+                json.dumps(dict(findings=[dict(note="test", path="x.py", line=1)]))
+            )
+            once(repo)
+            pr.create_review.assert_not_called()
+            once(repo, True)
+            pr.create_review.assert_called_once()
+            pr.get_reviews.return_value = [
+                Mock(body=pr.create_review.call_args.kwargs["body"])
+            ]
+            once(repo, True)
+            pr.create_review.assert_called_once()
