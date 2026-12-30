@@ -1,5 +1,7 @@
 # Patchscope
 
+[Open the interactive demo](https://anishchinnam.github.io/patchscope/) · Recorded examples online, live inference locally.
+
 Compare a Python change with and without repository context. The reviewer reads Git blobs and reports findings on added lines. It never imports the submitted Python modules.
 
 ## Local demo
