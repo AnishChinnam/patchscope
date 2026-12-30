@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Patchscope · Python review lab</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="run.js"></script>
+    <script defer src="lab.js"></script>
+  </head>
+  <body>
+    <header>
+      <b
+        ><svg viewBox="0 0 36 36" aria-hidden="true">
+          <path
+            d="m0 8 16 10L0 28M17 8l16 10-16 10"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="6"
+          /></svg
+        >Patchscope</b
+      ><a href="#bench">Benchmark ↓</a>
+    </header>
+    <main>
+      <div class="intro">
+        <h1>What did the<br />diff miss<span>?</span></h1>
+        <p>
+          Review a Python change twice. See what changes when the reviewer can
+          read the rest of the repository.
+        </p>
+      </div>
+      <section class="work">
+        <div class="code">
+          <label>Review sample<select id="choose"></select></label>
+          <div class="path">change.py <small id="mode"></small></div>
+          <textarea
+            spellcheck="false"
+            id="code"
+            aria-label="Python change"
+            maxlength="8000"
+          ></textarea>
+          <div id="reference">
+            ledger.py
+            <pre>
+def charge(amount, currency):
+    return amount, currency</pre>
+          </div>
+        </div>
+        <div class="results">
+          <div class="switch">
+            <button id="diff">Diff only</button
+            ><button id="repo">With context</button>
+          </div>
+          <div aria-live="polite" id="notes"></div>
+          <button id="review" hidden>Review edits ↗</button
+          ><small id="timing"></small>
+        </div>
+      </section>
+      <section id="bench">
+        <h2>Same cases.<br />More context.</h2>
+        <div>
+          <p>
+            16 hand-written examples. Eight contain a labeled issue. The other
+            eight should pass.
+          </p>
+          <div id="bars"></div>
+        </div>
+      </section>
+      <details>
+        <summary>What the reviewer can miss</summary>
+        <p>
+          Python syntax checks flag specific patterns. Repository mode adds
+          top-level call signatures for direct imports. Local Qwen ranks flagged
+          lines. Scores are uncalibrated preferences between two labels. The
+          model cannot recover missed issues. Inspect the zero divisor, mutable
+          constructor and deliberate suppression examples to see the limits.
+        </p>
+      </details>
+      <footer>Patchscope · Python review lab / Local analysis</footer>
+    </main>
+  </body>
+</html>
