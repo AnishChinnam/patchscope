@@ -279,3 +279,24 @@ details p {
     }
   }
 }
+.work [hidden] {
+  display: none;
+}
+#examples {
+  margin-top: 14px;
+}
+#assistant {
+  color: #102726;
+  font-size: 14px;
+  gap: 8px;
+  justify-content: start;
+  margin: 15px 0;
+}
+#assistant input {
+  accent-color: #102726;
+}
+
+#notes p {
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+}

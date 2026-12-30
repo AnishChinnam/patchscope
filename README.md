@@ -7,7 +7,7 @@ flowchart LR
     Git --> Diff --> Checks --> Ranking --> Review
 ```
 
-[Open the interactive demo](https://anishchinnam.github.io/patchscope/) · Recorded examples online, live inference locally.
+[Open the interactive demo](https://anishchinnam.github.io/patchscope/) · Live JavaScript and TypeScript pattern checks, recorded Python examples and optional local Qwen inference.
 
 Compare a Python change with and without repository context. The reviewer reads Git blobs and reports findings on added lines. It never imports the submitted Python modules.
 
@@ -18,7 +18,7 @@ With Python 3.11, run these commands in this directory.
     python -m unittest
     python serve.py
 
-Visit http://127.0.0.1:8761/ to edit the examples. The editor treats every line as changed. Static hosting of public/ provides recorded comparisons.
+Visit http://127.0.0.1:8761/ to edit the examples. The editor treats every line as changed. Static hosting of public/ provides recorded Python comparisons and editable JS/TS checks. Select Suggest a fix locally to generate a proposal for the first finding with PATCHSCOPE_MODEL configured. Always verify generated edits.
 
 ## Review a repository
 
