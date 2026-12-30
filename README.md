@@ -60,4 +60,4 @@ The optional triage model ranks code excerpts without creating findings or posti
 
 ### Register a private read-only GitHub App
 
-Run `python install_app.py OWNER REPO` from a private machine. Select only the intended repository on GitHub. The setup utility stores its key outside the checkout under ~/.config/patchscope with owner-only permissions. Use `python app.py` to collect reports. This app has no write permissions. GitHub Actions runs the same checks on pull requests even without the installation.
+Run `python install_app.py OWNER REPO` from a private machine. Select only the intended repository on GitHub. The setup utility stores its key outside the checkout under ~/.config/patchscope with owner-only permissions. Use `python app.py` to collect reports. Each scan explicitly requests a single-repository token, checks its access list and revokes it after use. Keep installation access set to Only select repositories as well. This app has no write permissions. GitHub Actions runs the same checks on pull requests even without the installation.

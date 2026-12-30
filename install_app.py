@@ -5,7 +5,8 @@ from pathlib import Path
 from urllib.parse import parse_qs, urlsplit
 from urllib.request import Request, urlopen
 import json, html, webbrowser, secrets, os, sys, time
-from github import Auth, Github
+from github import Auth
+from installation import scoped_client
 
 home = Path.home() / ".config" / "patchscope"
 
@@ -115,7 +116,7 @@ def register(account, project):
                 inst = api.get_repo_installation(account, project)
             except Exception:
                 return False
-        with Github(auth=auth.get_installation_auth(inst.id)) as g:
+        with scoped_client(auth, inst.id, info["repo"]) as g:
             if g.get_repo(info["repo"]).full_name.lower() != info["repo"].lower():
                 return False
         info["installation"] = inst.id

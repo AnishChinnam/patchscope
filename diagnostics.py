@@ -1,6 +1,7 @@
 """Run deterministic correctness checks on text, ignoring repository configuration."""
 
-import json, subprocess
+import json, subprocess, sys
+from pathlib import Path
 
 CHECKS = "F,B,E711,E712,E713,E714,E721,E722,E731,PLE,PLW,RET,ASYNC,RUF005,RUF006,RUF008,RUF009,RUF012,RUF013,RUF015,RUF016,RUF017,RUF018,RUF019,RUF020,RUF021,RUF022,RUF023"
 
@@ -8,9 +9,10 @@ CHECKS = "F,B,E711,E712,E713,E714,E721,E722,E731,PLE,PLW,RET,ASYNC,RUF005,RUF006
 def diagnose(path, src, lines, strict=False):
     if not lines or not path.endswith(".py"):
         return []
+    bundled = Path(sys.executable).with_name("ruff")
     result = subprocess.run(
         [
-            "ruff",
+            str(bundled) if bundled.is_file() else "ruff",
             "check",
             "--isolated",
             "--no-cache",

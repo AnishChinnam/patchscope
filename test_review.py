@@ -116,3 +116,16 @@ class CorrectnessTests(unittest.TestCase):
             [r["rule"] for r in diagnose("a.py", text, {2}, strict=True)], ["F821"]
         )
         self.assertFalse(diagnose("a.py", text, {1}, strict=True))
+
+
+class ScopeTest(unittest.TestCase):
+    def test_read_only(self):
+        from installation import access_request
+
+        data = access_request("example/sample")
+        self.assertEqual(data["repositories"], ["sample"])
+        self.assertEqual(
+            data["permissions"], {"contents": "read", "pull_requests": "read"}
+        )
+        with self.assertRaises(ValueError):
+            access_request("**")

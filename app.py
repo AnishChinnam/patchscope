@@ -64,7 +64,8 @@ def once(repo, post=False):
 
 
 if __name__ == "__main__":
-    from github import Auth, Github
+    from github import Auth
+    from installation import scoped_client
 
     config = Path.home() / ".config" / "patchscope" / "installation.json"
     if config.is_file() and "APP_ID" not in os.environ:
@@ -80,10 +81,12 @@ if __name__ == "__main__":
     auth = Auth.AppAuth(
         int(os.environ["APP_ID"]), Path(os.environ["APP_KEY_FILE"]).read_text()
     )
-    with Github(
-        auth=auth.get_installation_auth(int(os.environ["INSTALLATION_ID"]))
+    with scoped_client(
+        auth,
+        os.environ["INSTALLATION_ID"],
+        os.environ["GITHUB_REPOSITORY"],
+        "--post" in sys.argv,
     ) as client:
         repo = client.get_repo(os.environ["GITHUB_REPOSITORY"])
-        if repo.private:
-            raise SystemExit("Public repositories only")
         once(repo, "--post" in sys.argv)
+        print("Review scan complete for", repo.full_name)
