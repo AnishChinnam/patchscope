@@ -1,4 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 660">
+<style>
+  @media (prefers-reduced-motion:no-preference){
+    .lens{transform-origin:510px 190px;animation:inspect 6.6s cubic-bezier(.45,0,.55,1) infinite}
+    .reflection{animation:glint 3.3s ease-in-out infinite}
+    @keyframes inspect{
+      0%,100%{transform:translate(0,0)}
+      24%,32%{transform:translate(-109px,71px) rotate(-5deg)}
+      57%,66%{transform:translate(48px,84px) rotate(3deg)}
+      83%{transform:translate(26px,29px) rotate(1deg)}
+    }
+    @keyframes glint{0%,100%{opacity:.5}50%{opacity:1;transform:translate(6px,4px)}}
+  }
+</style>
 <defs>
 <radialGradient id="shadow"><stop stop-color="#06372c" stop-opacity=".52"/><stop offset="1" stop-color="#094734" stop-opacity="0"/></radialGradient>
 <linearGradient id="glass" x2=".8" y2="1"><stop stop-color="#ecffff"/><stop offset=".55" stop-color="#5fffd2" stop-opacity=".56"/><stop offset="1" stop-color="#00aa7f"/></linearGradient>
@@ -31,6 +44,7 @@
 <rect x="85" y="340" width="211" height="15" rx="4"/>
 <rect x="49" y="381" width="86" height="15" rx="4"/>
 </g>
+<g class="lens">
 <path d="M605 320L856 504Q875 531 841 541L564 349Z" fill="#01312a" opacity=".2" stroke="none"/>
 <path d="M601 258L733 353 704 388 570 291Z" fill="#ffe896"/>
 <path d="M699 323Q645 328 648 392L842 544Q914 552 904 476Z" fill="#092e27"/>
@@ -42,5 +56,5 @@
 <circle cx="510" cy="180" r="142" fill="#092e27"/>
 <circle cx="507" cy="188" r="133" fill="url(#glass)"/>
 <path d="M463 139L419 186 463 231M553 139L597 186 553 231M527 117L489 254" stroke-width="19" fill="none"/>
-<path d="M398 162Q408 100 482 77M394 187V198" stroke="#fff" stroke-width="13" stroke-linecap="round" fill="none"/>
-</g></svg>
+<path class="reflection" d="M398 162Q408 100 482 77M394 187V198" stroke="#fff" stroke-width="13" stroke-linecap="round" fill="none"/>
+</g></g></svg>
