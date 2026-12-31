@@ -1,5 +1,9 @@
 # Patchscope
 
+[![CI](https://github.com/AnishChinnam/patchscope/actions/workflows/verify.yml/badge.svg)](https://github.com/AnishChinnam/patchscope/actions/workflows/verify.yml)
+
+**Patchscope reviews Python changes with repository-aware AST checks.** It reads Git blobs and reports findings only on added lines. For pull requests, the example workflow in `examples/review.yml` produces a read-only report; setup steps are under [Review a repository](#review-a-repository).
+
 [Watch the short walkthrough](docs/walkthrough.mp4)
 
 ```mermaid
