@@ -81,3 +81,18 @@ html:has(:focus-visible) { scroll-behavior: auto; }
     }
   }
 }
+
+/* Workspace typography and interaction states */
+#reviewer .path { font: 500 14px/1.6 ui-monospace, monospace; padding-bottom: 16px; border-bottom: 1px solid #ffffff40; }
+#reviewer .results { background: #bcf4da; }
+#reviewer .switch { border: 1px solid #39705e; padding: 3px; border-radius: 6px; }
+#reviewer .switch button { min-height: 44px; border: 0; border-radius: 3px; color: #113d34; font-weight: 600; }
+#reviewer .switch button[aria-pressed=true] { color: #e3fff1; background: #103f33; }
+#reviewer #notes { line-height: 1.6; }
+#bench h2 { letter-spacing: -.04em; text-wrap: balance; }
+#bench #bars { font-variant-numeric: tabular-nums; }
+#bench .track { gap: 3px; min-height: 16px; }
+main details summary { display: flex; justify-content: space-between; align-items: center; gap: 20px; min-height: 48px; font-size: clamp(17px,1.6vw,23px); }
+main details summary::after { content: "+"; font: 400 28px/1 monospace; }
+main details[open] summary::after { content: "−"; }
+main details p { max-width: 64ch; line-height: 1.65; }
