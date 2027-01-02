@@ -178,8 +178,9 @@ section {
   .edge a {
     transition: transform 0.25s;
   }
-  .edge a:hover {
-    transform: translateY(-4px);
+  @media (hover: hover) and (pointer: fine) {
+    .edge a:hover span { transform: translateY(3px); }
+    .edge a span { transition: transform 150ms ease-out; }
   }
   @keyframes enter {
     from {
@@ -264,3 +265,13 @@ section {
   .poster:after{top:11%;left:15%}
   .mast:after{top:62svh;right:8%}
 }
+
+.poster .mast a, .poster .edge a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  box-sizing: border-box;
+}
+.poster .mast a { margin-block: -11px; }
+.poster a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; }
+.poster:focus-within :is(.mast, .edge) { animation: none; }
