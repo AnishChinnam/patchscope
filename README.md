@@ -4,6 +4,33 @@
 
 **Patchscope reviews Python changes with repository-aware AST checks.** It reads Git blobs and reports findings only on added lines. For pull requests, the example workflow in `examples/review.yml` produces a read-only report; setup steps are under [Review a repository](#review-a-repository).
 
+[Real pull request replay](docs/pr15.md) · Three shared defaults before the fix, zero after. [Raw output](docs/pr15.json)
+
+## Run on another repository
+
+Add these steps to a `pull_request` job with `contents: read` on an Ubuntu runner. Pin the action to a reviewed commit for production. No token or model key is required by the scanner.
+
+```yaml
+- uses: actions/checkout@v4
+  with:
+    fetch-depth: 0
+    persist-credentials: false
+- uses: AnishChinnam/patchscope@main
+  id: review
+  with:
+    base: ${{ github.event.pull_request.base.sha }}
+    head: ${{ github.event.pull_request.head.sha }}
+- uses: actions/upload-artifact@v4
+  with:
+    name: patchscope
+    path: ${{ steps.review.outputs.report }}
+```
+
+## From finding to proposed fix
+
+Run `python3 repair.py path/to/file.py 12` with the reported line. It proposes a unified diff for a single unannotated empty list or dictionary default and rechecks syntax and the finding. Inspect the patch before applying it. Passing explicit None now initializes an empty collection, which may change the intended API. Only the local fixture in `test_repair.py` runs behavior checks. This command never executes a target repository or posts a PR.
+
+
 [Watch the short walkthrough](docs/walkthrough.mp4)
 
 ```mermaid

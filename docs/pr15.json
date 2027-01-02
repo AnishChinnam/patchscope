@@ -1,0 +1,23 @@
+{
+  "before": [
+    {
+      "path": "apisync/__init__.py",
+      "line": 11,
+      "rule": "Shared default",
+      "note": "Calls share this mutable default. Use None and create a fresh value inside the function."
+    },
+    {
+      "path": "apisync/__init__.py",
+      "line": 12,
+      "rule": "Shared default",
+      "note": "Calls share this mutable default. Use None and create a fresh value inside the function."
+    },
+    {
+      "path": "apisync/__init__.py",
+      "line": 13,
+      "rule": "Shared default",
+      "note": "Calls share this mutable default. Use None and create a fresh value inside the function."
+    }
+  ],
+  "after": []
+}

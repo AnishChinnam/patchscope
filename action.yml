@@ -1,0 +1,28 @@
+name: Patchscope review
+description: Read changed source blobs without running the target repository
+inputs:
+  base:
+    description: Base commit SHA
+    required: true
+  head:
+    description: Head commit SHA
+    required: true
+outputs:
+  report:
+    description: Path to JSON findings
+    value: ${{ steps.scan.outputs.report }}
+runs:
+  using: composite
+  steps:
+    - id: scan
+      shell: bash
+      env:
+        BASE_SHA: ${{ inputs.base }}
+        HEAD_SHA: ${{ inputs.head }}
+      run: |
+        set -eu
+        [[ "$BASE_SHA" =~ ^[0-9a-f]{40}$ && "$HEAD_SHA" =~ ^[0-9a-f]{40}$ ]]
+        report=$(mktemp "$RUNNER_TEMP/patchscope.XXXXXX")
+        python3 -E -s "$GITHUB_ACTION_PATH/review.py" "$BASE_SHA" "$HEAD_SHA" > "$report"
+        python3 -I -c 'import json,sys; r=json.load(open(sys.argv[1])); print("Patchscope found",len(r["findings"]),"flags across",r["changed_files"],"source files.")' "$report" >> "$GITHUB_STEP_SUMMARY"
+        echo "report=$report" >> "$GITHUB_OUTPUT"
