@@ -2,6 +2,16 @@
 
 [![CI](https://github.com/AnishChinnam/patchscope/actions/workflows/verify.yml/badge.svg)](https://github.com/AnishChinnam/patchscope/actions/workflows/verify.yml)
 
+## Five merged fixes
+
+[Per-file results](docs/pr-results.json) · [Labeled lines and commit IDs](docs/pr-labels.json) · [Replay script](replay_defaults.py)
+
+Run `python replay_defaults.py` to fetch source as text. On seven files from five PRs selected for mutable-default fixes, the shared-default rule found 11/11 labeled lines before the changes and flagged none after. Line precision was 11/11 and recall was 11/11. Extra flags on changed lines in either revision count as false positives. This narrow, hand-selected sample cannot estimate general review accuracy.
+
+### What it cannot catch
+
+The rule misses aliases such as `cache = {}` followed by `def f(data=cache)`, and calls through a custom factory such as `def f(data=make_cache())`. It cannot infer whether a function mutates a shared object. The broader [BugsInPy replay](paired.json) recorded zero flags on both sides of Black bug 1.
+
 **Patchscope reviews Python changes with repository-aware AST checks.** It reads Git blobs and reports findings only on added lines. For pull requests, the example workflow in `examples/review.yml` produces a read-only report; setup steps are under [Review a repository](#review-a-repository).
 
 [Real pull request replay](docs/pr15.md) · Three shared defaults before the fix, zero after. [Raw output](docs/pr15.json)

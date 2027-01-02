@@ -15,14 +15,14 @@ def source(ref):
         return response.read().decode()
 
 
-def replay(before, after):
+def replay(before, after, path=PATH):
     old, new = before.splitlines(), after.splitlines()
     rows = [set(), set()]
     for tag, a, b, c, d in difflib.SequenceMatcher(None, old, new, autojunk=False).get_opcodes():
         if tag != "equal":
             rows[0].update(range(a + 1, b + 1))
             rows[1].update(range(c + 1, d + 1))
-    return {name: review({PATH: text}, {PATH: lines})["findings"]
+    return {name: review({path: text}, {path: lines})["findings"]
             for name, text, lines in zip(("before", "after"), (before, after), rows)}
 
 

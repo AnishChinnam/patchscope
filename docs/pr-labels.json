@@ -1,0 +1,67 @@
+[
+  {
+    "repo": "rv-solomasov/apisync",
+    "pr": 15,
+    "base": "6e8a7a082fb61aef2eec566c4dbd3ec994d20d2f",
+    "merged": "ce9c50f855a82482c45ba720172c78baea1b9d03",
+    "labels": {
+      "apisync/__init__.py": [
+        11,
+        12,
+        13
+      ]
+    }
+  },
+  {
+    "repo": "Open-Source-Legal/OpenContracts",
+    "pr": 2777,
+    "base": "6340492eb8e6d4e0f5f3e87c89c757fe605f19a6",
+    "merged": "e57259a4ce1bc461f1656420747e7025c6c92624",
+    "labels": {
+      "opencontractserver/utils/importing.py": [
+        43
+      ]
+    }
+  },
+  {
+    "repo": "oxsecurity/megalinter",
+    "pr": 10203,
+    "base": "f7cb3ac22cb357899d79e7a83983100cce039ac1",
+    "merged": "e4b475d20ce959a90854360e249fad3d57be81d2",
+    "labels": {
+      "megalinter/config.py": [
+        643,
+        764
+      ],
+      "megalinter/linter_factory.py": [
+        67
+      ],
+      "server/errors.py": [
+        17
+      ]
+    }
+  },
+  {
+    "repo": "karmab/kcli",
+    "pr": 915,
+    "base": "339453649f73d78eabe2e9403283fd593ab2db5b",
+    "merged": "d2713052dfb2852377b8ac6caf31ef5d3bc6976c",
+    "labels": {
+      "extras/create_playbook.py": [
+        67,
+        111
+      ]
+    }
+  },
+  {
+    "repo": "tycohen/PTAOptimizer",
+    "pr": 4,
+    "base": "b7f19f51e6d00e0c491fbf50dea99fd18aecb2b6",
+    "merged": "1a4e15d062a16a12270bbd70873bb6551536e8da",
+    "labels": {
+      "src/ptaoptimizer/pta.py": [
+        19
+      ]
+    }
+  }
+]

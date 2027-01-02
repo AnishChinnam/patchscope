@@ -1,0 +1,83 @@
+{
+  "tp": 11,
+  "fp": 0,
+  "fn": 0,
+  "precision": 1.0,
+  "recall": 1.0,
+  "files": [
+    {
+      "pr": "https://github.com/rv-solomasov/apisync/pull/15",
+      "path": "apisync/__init__.py",
+      "tp": [
+        11,
+        12,
+        13
+      ],
+      "fp_before": [],
+      "fp_after": [],
+      "fn": []
+    },
+    {
+      "pr": "https://github.com/Open-Source-Legal/OpenContracts/pull/2777",
+      "path": "opencontractserver/utils/importing.py",
+      "tp": [
+        43
+      ],
+      "fp_before": [],
+      "fp_after": [],
+      "fn": []
+    },
+    {
+      "pr": "https://github.com/oxsecurity/megalinter/pull/10203",
+      "path": "megalinter/config.py",
+      "tp": [
+        643,
+        764
+      ],
+      "fp_before": [],
+      "fp_after": [],
+      "fn": []
+    },
+    {
+      "pr": "https://github.com/oxsecurity/megalinter/pull/10203",
+      "path": "megalinter/linter_factory.py",
+      "tp": [
+        67
+      ],
+      "fp_before": [],
+      "fp_after": [],
+      "fn": []
+    },
+    {
+      "pr": "https://github.com/oxsecurity/megalinter/pull/10203",
+      "path": "server/errors.py",
+      "tp": [
+        17
+      ],
+      "fp_before": [],
+      "fp_after": [],
+      "fn": []
+    },
+    {
+      "pr": "https://github.com/karmab/kcli/pull/915",
+      "path": "extras/create_playbook.py",
+      "tp": [
+        67,
+        111
+      ],
+      "fp_before": [],
+      "fp_after": [],
+      "fn": []
+    },
+    {
+      "pr": "https://github.com/tycohen/PTAOptimizer/pull/4",
+      "path": "src/ptaoptimizer/pta.py",
+      "tp": [
+        19
+      ],
+      "fp_before": [],
+      "fp_after": [],
+      "fn": []
+    }
+  ]
+}
