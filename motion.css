@@ -96,3 +96,20 @@ main details summary { display: flex; justify-content: space-between; align-item
 main details summary::after { content: "+"; font: 400 28px/1 monospace; }
 main details[open] summary::after { content: "−"; }
 main details p { max-width: 64ch; line-height: 1.65; }
+
+
+/* Printed dot screen on the findings pane, clear of code. */
+#reviewer .results { position: relative; isolation: isolate; }
+#reviewer .results::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  background: radial-gradient(circle, #12634a 1.1px, transparent 1.3px) 0 0 / 6px 6px;
+  mask-image: radial-gradient(ellipse 68% 52% at 100% 100%, #0009, transparent);
+}
+#reviewer .switch button[aria-pressed=true] {
+  background: linear-gradient(110deg, #09312b, #155048 54%, #183756);
+  box-shadow: inset 0 -3px #5ad8a1;
+}
