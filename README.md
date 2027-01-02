@@ -2,6 +2,18 @@
 
 [![CI](https://github.com/AnishChinnam/patchscope/actions/workflows/verify.yml/badge.svg)](https://github.com/AnishChinnam/patchscope/actions/workflows/verify.yml)
 
+## Python architecture review
+
+```sh
+python review.py HEAD~1 HEAD --architecture --graph imports.dot
+# Optional with Graphviz installed
+dot -Tsvg imports.dot -o imports.svg
+```
+
+The JSON report includes import cycles, transitive callers of changed and deleted files, unresolved references to deleted modules, shared dependencies and skipped files. Add `--zones zones.json` with a path map such as `{"app.py":"web","review.py":"analysis"}` to highlight cross-zone imports. Green nodes are affected callers and orange edges cross declared zones. The graph file must be new.
+
+This uses Python ASTs and repository-root module names. Dynamic imports, external services, nested source roots and runtime access controls need separate review. A crossing is a review prompt, not proof of a missing control. High fan-in alone does not establish a single point of failure.
+
 ## Five merged fixes
 
 [Per-file results](docs/pr-results.json) · [Labeled lines and commit IDs](docs/pr-labels.json) · [Replay script](replay_defaults.py)

@@ -216,6 +216,8 @@ def compare(
     explain=False,
     checks=False,
     triage=False,
+    architecture=False,
+    zones=None,
 ):
     base, head = [
         git("rev-parse", "--verify", "--end-of-options", ref + "^{commit}").strip()
@@ -265,6 +267,21 @@ def compare(
         if p.endswith((".py", ".js", ".ts", ".tsx", ".jsx"))
     }
     report = review(files, changes, context, weights)
+    if architecture:
+        from architecture import audit
+
+        removed = git(
+            "diff",
+            "--no-renames",
+            "--diff-filter=D",
+            "--name-only",
+            "-z",
+            base,
+            head,
+            "--",
+            "*.py",
+        ).split("\0")[:-1]
+        report["architecture"] = audit(files, paths + removed, zones)
     if checks:
         from diagnostics import diagnose
 
@@ -301,7 +318,16 @@ def main():
         action="store_true",
         help="Rank review locations separately from actionable findings",
     )
+    p.add_argument(
+        "--graph", type=Path, help="Write imports to a new Graphviz DOT file"
+    )
+    p.add_argument("--architecture", action="store_true")
+    p.add_argument(
+        "--zones", type=Path, help="JSON mapping Python file paths to trust zones"
+    )
     args = p.parse_args()
+    if (args.architecture or args.graph or args.zones) and args.diff_only:
+        p.error("Architecture analysis needs full context")
     if bool(args.query) != bool(args.encoder) or args.explain and not args.model:
         p.error("Use --query with --encoder and --explain with --model")
     report = compare(
@@ -314,7 +340,14 @@ def main():
         args.explain,
         args.checks,
         args.triage,
+        args.architecture or bool(args.graph or args.zones),
+        json.loads(args.zones.read_text()) if args.zones else None,
     )
+    if args.graph:
+        from architecture import graphviz
+
+        with args.graph.open("x") as out:
+            out.write(graphviz(report["architecture"]))
     print(json.dumps(report, indent=2))
     if args.post and report["findings"]:
         pr = json.loads(
